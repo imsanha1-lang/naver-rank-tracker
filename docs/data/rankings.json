@@ -1190,6 +1190,16 @@
     "datetime": "2026-12-13 12:01"
   },
   {
+    "keyword": "전주미용실",
+    "place_name": "리안헤어 전주효자점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:02"
+  },
+  {
     "keyword": "전주효자동미용실",
     "place_name": "리안헤어 전주효자점",
     "rank": 3,
@@ -2380,6 +2390,16 @@
     "datetime": "2026-12-13 12:01"
   },
   {
+    "keyword": "전주효자동미용실",
+    "place_name": "리안헤어 전주효자점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:02"
+  },
+  {
     "keyword": "에코시티미용실",
     "place_name": "리안헤어 에코시티점",
     "rank": 7,
@@ -2728,6 +2748,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:02"
+  },
+  {
+    "keyword": "에코시티미용실",
+    "place_name": "리안헤어 에코시티점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:03"
   },
   {
     "keyword": "송천동미용실",
@@ -3080,6 +3110,16 @@
     "datetime": "2026-12-13 12:03"
   },
   {
+    "keyword": "송천동미용실",
+    "place_name": "리안헤어 에코시티점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:03"
+  },
+  {
     "keyword": "호성동미용실",
     "place_name": "리안헤어 에코시티점",
     "rank": 69,
@@ -3428,6 +3468,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:03"
+  },
+  {
+    "keyword": "호성동미용실",
+    "place_name": "리안헤어 에코시티점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:03"
   },
   {
     "keyword": "의왕미용실",
@@ -4100,6 +4150,16 @@
     "datetime": "2026-12-13 12:04"
   },
   {
+    "keyword": "의왕미용실",
+    "place_name": "리안헤어 의왕시청점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:05"
+  },
+  {
     "keyword": "의왕시청미용실",
     "place_name": "리안헤어 의왕시청점",
     "rank": 1,
@@ -4770,6 +4830,16 @@
     "datetime": "2026-12-13 12:04"
   },
   {
+    "keyword": "의왕시청미용실",
+    "place_name": "리안헤어 의왕시청점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:05"
+  },
+  {
     "keyword": "고천동미용실",
     "place_name": "리안헤어 의왕시청점",
     "rank": 2,
@@ -5440,6 +5510,16 @@
     "datetime": "2026-12-13 12:04"
   },
   {
+    "keyword": "고천동미용실",
+    "place_name": "리안헤어 의왕시청점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:05"
+  },
+  {
     "keyword": "감이동미용실",
     "place_name": "리안헤어 감일중앙로점",
     "rank": 1,
@@ -6098,6 +6178,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:05"
+  },
+  {
+    "keyword": "감이동미용실",
+    "place_name": "리안헤어 감일중앙로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:07"
   },
   {
     "keyword": "아산미용실",
@@ -6760,6 +6850,16 @@
     "datetime": "2026-12-13 12:07"
   },
   {
+    "keyword": "아산미용실",
+    "place_name": "리안헤어 아산배방역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:09"
+  },
+  {
     "keyword": "배방미용실",
     "place_name": "리안헤어 아산배방역점",
     "rank": 15,
@@ -7418,6 +7518,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:07"
+  },
+  {
+    "keyword": "배방미용실",
+    "place_name": "리안헤어 아산배방역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:09"
   },
   {
     "keyword": "배방역미용실",
@@ -8080,6 +8190,16 @@
     "datetime": "2026-12-13 12:07"
   },
   {
+    "keyword": "배방역미용실",
+    "place_name": "리안헤어 아산배방역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:09"
+  },
+  {
     "keyword": "남가좌동미용실",
     "place_name": "리안헤어 명지대3호점",
     "rank": 20,
@@ -8728,6 +8848,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:08"
+  },
+  {
+    "keyword": "남가좌동미용실",
+    "place_name": "리안헤어 명지대3호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:10"
   },
   {
     "keyword": "가재울미용실",
@@ -9380,6 +9510,16 @@
     "datetime": "2026-12-13 12:08"
   },
   {
+    "keyword": "가재울미용실",
+    "place_name": "리안헤어 명지대3호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:10"
+  },
+  {
     "keyword": "명지대미용실",
     "place_name": "리안헤어 명지대3호점",
     "rank": 26,
@@ -10028,6 +10168,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:09"
+  },
+  {
+    "keyword": "명지대미용실",
+    "place_name": "리안헤어 명지대3호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:10"
   },
   {
     "keyword": "다산미용실",
@@ -10680,6 +10830,16 @@
     "datetime": "2026-12-13 12:10"
   },
   {
+    "keyword": "다산미용실",
+    "place_name": "리안헤어 다산역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:12"
+  },
+  {
     "keyword": "다산동미용실",
     "place_name": "리안헤어 다산역점",
     "rank": 25,
@@ -11328,6 +11488,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:10"
+  },
+  {
+    "keyword": "다산동미용실",
+    "place_name": "리안헤어 다산역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:12"
   },
   {
     "keyword": "다산역미용실",
@@ -11980,6 +12150,16 @@
     "datetime": "2026-12-13 12:10"
   },
   {
+    "keyword": "다산역미용실",
+    "place_name": "리안헤어 다산역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:12"
+  },
+  {
     "keyword": "은평구미용실",
     "place_name": "리안헤어 연신내역점",
     "rank": 15,
@@ -12630,6 +12810,16 @@
     "datetime": "2026-12-13 12:11"
   },
   {
+    "keyword": "은평구미용실",
+    "place_name": "리안헤어 연신내역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:14"
+  },
+  {
     "keyword": "연신내미용실",
     "place_name": "리안헤어 연신내역점",
     "rank": 3,
@@ -13278,6 +13468,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:11"
+  },
+  {
+    "keyword": "연신내미용실",
+    "place_name": "리안헤어 연신내역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:14"
   },
   {
     "keyword": "갈현동미용실",
@@ -13930,6 +14130,16 @@
     "datetime": "2026-12-13 12:11"
   },
   {
+    "keyword": "갈현동미용실",
+    "place_name": "리안헤어 연신내역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:14"
+  },
+  {
     "keyword": "노원미용실",
     "place_name": "리안헤어 크레파스마들역2호점",
     "rank": null,
@@ -14578,6 +14788,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:12"
+  },
+  {
+    "keyword": "노원미용실",
+    "place_name": "리안헤어 크레파스마들역2호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:16"
   },
   {
     "keyword": "상계동미용실",
@@ -15230,6 +15450,16 @@
     "datetime": "2026-12-13 12:13"
   },
   {
+    "keyword": "상계동미용실",
+    "place_name": "리안헤어 크레파스마들역2호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:16"
+  },
+  {
     "keyword": "마들역미용실",
     "place_name": "리안헤어 크레파스마들역2호점",
     "rank": 13,
@@ -15878,6 +16108,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:13"
+  },
+  {
+    "keyword": "마들역미용실",
+    "place_name": "리안헤어 크레파스마들역2호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:16"
   },
   {
     "keyword": "수원미용실",
@@ -16530,6 +16770,16 @@
     "datetime": "2026-12-13 12:14"
   },
   {
+    "keyword": "수원미용실",
+    "place_name": "리안헤어 인계파비오더씨타점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:18"
+  },
+  {
     "keyword": "인계동미용실",
     "place_name": "리안헤어 인계파비오더씨타점",
     "rank": 87,
@@ -17180,6 +17430,16 @@
     "datetime": "2026-12-13 12:14"
   },
   {
+    "keyword": "인계동미용실",
+    "place_name": "리안헤어 인계파비오더씨타점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:18"
+  },
+  {
     "keyword": "수원시청역미용실",
     "place_name": "리안헤어 인계파비오더씨타점",
     "rank": 110,
@@ -17828,6 +18088,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:14"
+  },
+  {
+    "keyword": "수원시청역미용실",
+    "place_name": "리안헤어 인계파비오더씨타점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:18"
   },
   {
     "keyword": "압구정미용실",
@@ -18810,6 +19080,16 @@
     "datetime": "2026-12-13 12:16"
   },
   {
+    "keyword": "압구정미용실",
+    "place_name": "리안헤어 블랙 압구정로데오점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:19"
+  },
+  {
     "keyword": "압구정로데오미용실",
     "place_name": "리안헤어 블랙 압구정로데오점",
     "rank": 113,
@@ -19790,6 +20070,16 @@
     "datetime": "2026-12-13 12:16"
   },
   {
+    "keyword": "압구정로데오미용실",
+    "place_name": "리안헤어 블랙 압구정로데오점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:19"
+  },
+  {
     "keyword": "압구정로데오역미용실",
     "place_name": "리안헤어 블랙 압구정로데오점",
     "rank": 124,
@@ -20768,6 +21058,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:16"
+  },
+  {
+    "keyword": "압구정로데오역미용실",
+    "place_name": "리안헤어 블랙 압구정로데오점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:19"
   },
   {
     "keyword": "평택용죽미용실",
@@ -22010,6 +22310,16 @@
     "datetime": "2026-12-13 12:17"
   },
   {
+    "keyword": "평택용죽미용실",
+    "place_name": "리안헤어 평택용죽점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:21"
+  },
+  {
     "keyword": "천호미용실",
     "place_name": "H STYLE헤어살롱 강동역점",
     "rank": 270,
@@ -23138,6 +23448,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:19"
+  },
+  {
+    "keyword": "천호미용실",
+    "place_name": "H STYLE헤어살롱 강동역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:23"
   },
   {
     "keyword": "서초미용실",
@@ -24370,6 +24690,16 @@
     "datetime": "2026-12-13 12:21"
   },
   {
+    "keyword": "서초미용실",
+    "place_name": "리안헤어 강남역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_NAME_NOT_RESOLVED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not avail",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:22"
+  },
+  {
     "keyword": "인천검단미용실",
     "place_name": "리안헤어 검단문화체육센터점",
     "rank": 108,
@@ -25580,6 +25910,16 @@
     "datetime": "2026-12-13 12:23"
   },
   {
+    "keyword": "인천검단미용실",
+    "place_name": "리안헤어 검단문화체육센터점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:24"
+  },
+  {
     "keyword": "북구미용실",
     "place_name": "리안헤어 광주용봉점",
     "rank": 264,
@@ -26780,6 +27120,16 @@
     "datetime": "2026-12-13 12:25"
   },
   {
+    "keyword": "북구미용실",
+    "place_name": "리안헤어 광주용봉점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:26"
+  },
+  {
     "keyword": "광주진월미용실",
     "place_name": "리안헤어 광주진월점",
     "rank": 11,
@@ -27948,6 +28298,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:27"
+  },
+  {
+    "keyword": "광주진월미용실",
+    "place_name": "리안헤어 광주진월점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:27"
   },
   {
     "keyword": "매교미용실",
@@ -29130,6 +29490,16 @@
     "datetime": "2026-12-13 12:29"
   },
   {
+    "keyword": "매교미용실",
+    "place_name": "리안헤어 매교역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:29"
+  },
+  {
     "keyword": "신정네거리미용실",
     "place_name": "리안헤어 목동신트리공원점",
     "rank": 19,
@@ -30308,6 +30678,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:31"
+  },
+  {
+    "keyword": "신정네거리미용실",
+    "place_name": "리안헤어 목동신트리공원점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:31"
   },
   {
     "keyword": "수서미용실",
@@ -31490,6 +31870,16 @@
     "datetime": "2026-12-13 12:32"
   },
   {
+    "keyword": "수서미용실",
+    "place_name": "리안헤어 수서역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:32"
+  },
+  {
     "keyword": "장안구미용실",
     "place_name": "리안헤어 수원정자sk뷰점",
     "rank": 38,
@@ -32668,6 +33058,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:33"
+  },
+  {
+    "keyword": "장안구미용실",
+    "place_name": "리안헤어 수원정자sk뷰점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:35"
   },
   {
     "keyword": "금천구청역미용실",
@@ -33850,6 +34250,16 @@
     "datetime": "2026-12-13 12:35"
   },
   {
+    "keyword": "금천구청역미용실",
+    "place_name": "리안헤어 시흥사거리점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:36"
+  },
+  {
     "keyword": "장안미용실",
     "place_name": "리안헤어 장안점",
     "rank": 2,
@@ -35028,6 +35438,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:36"
+  },
+  {
+    "keyword": "장안미용실",
+    "place_name": "리안헤어 장안점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:38"
   },
   {
     "keyword": "예산미용실",
@@ -36210,6 +36630,16 @@
     "datetime": "2026-12-13 12:37"
   },
   {
+    "keyword": "예산미용실",
+    "place_name": "리안헤어 충남도청점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:40"
+  },
+  {
     "keyword": "정자미용실",
     "place_name": "에이치스타일 정자점",
     "rank": 18,
@@ -37298,6 +37728,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:38"
+  },
+  {
+    "keyword": "정자미용실",
+    "place_name": "에이치스타일 정자점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:41"
   },
   {
     "keyword": "노량진미용실",
@@ -38490,6 +38930,16 @@
     "datetime": "2026-12-13 12:40"
   },
   {
+    "keyword": "노량진미용실",
+    "place_name": "H STYLE 헤어살롱 노량진점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:43"
+  },
+  {
     "keyword": "노량진역미용실",
     "place_name": "H STYLE 헤어살롱 노량진점",
     "rank": 2,
@@ -39678,6 +40128,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:40"
+  },
+  {
+    "keyword": "노량진역미용실",
+    "place_name": "H STYLE 헤어살롱 노량진점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:43"
   },
   {
     "keyword": "동작구미용실",
@@ -40870,6 +41330,16 @@
     "datetime": "2026-12-13 12:40"
   },
   {
+    "keyword": "동작구미용실",
+    "place_name": "H STYLE 헤어살롱 노량진점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:43"
+  },
+  {
     "keyword": "강남미용실",
     "place_name": "리안헤어 강남양재역점",
     "rank": null,
@@ -42038,6 +42508,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:41"
+  },
+  {
+    "keyword": "강남미용실",
+    "place_name": "리안헤어 강남양재역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:45"
   },
   {
     "keyword": "고덕미용실",
@@ -43220,6 +43700,16 @@
     "datetime": "2026-12-13 12:43"
   },
   {
+    "keyword": "고덕미용실",
+    "place_name": "리안헤어 강일2지구점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:47"
+  },
+  {
     "keyword": "관양동미용실",
     "place_name": "리안헤어 관양동편마을점",
     "rank": 21,
@@ -44388,6 +44878,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:44"
+  },
+  {
+    "keyword": "관양동미용실",
+    "place_name": "리안헤어 관양동편마을점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:48"
   },
   {
     "keyword": "광명사거리미용실",
@@ -45560,6 +46060,16 @@
     "datetime": "2026-12-13 12:45"
   },
   {
+    "keyword": "광명사거리미용실",
+    "place_name": "리안헤어 광명사거리역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:50"
+  },
+  {
     "keyword": "봉천동미용실",
     "place_name": "리안헤어 낙성대점",
     "rank": 125,
@@ -46718,6 +47228,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:47"
+  },
+  {
+    "keyword": "봉천동미용실",
+    "place_name": "리안헤어 낙성대점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:52"
   },
   {
     "keyword": "내포미용실",
@@ -47888,6 +48408,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:48"
+  },
+  {
+    "keyword": "내포미용실",
+    "place_name": "리안헤어 내포첫마을점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:53"
   },
   {
     "keyword": "내포신도시미용실",
@@ -49070,6 +49600,16 @@
     "datetime": "2026-12-13 12:49"
   },
   {
+    "keyword": "내포신도시미용실",
+    "place_name": "리안헤어 내포첫마을점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:53"
+  },
+  {
     "keyword": "홍성미용실",
     "place_name": "리안헤어 내포첫마을점",
     "rank": 6,
@@ -50250,6 +50790,16 @@
     "datetime": "2026-12-13 12:49"
   },
   {
+    "keyword": "홍성미용실",
+    "place_name": "리안헤어 내포첫마을점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:53"
+  },
+  {
     "keyword": "혜화미용실",
     "place_name": "리안헤어 대학로점",
     "rank": 7,
@@ -51410,6 +51960,16 @@
     "datetime": "2026-12-13 12:50"
   },
   {
+    "keyword": "혜화미용실",
+    "place_name": "리안헤어 대학로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:55"
+  },
+  {
     "keyword": "동탄영천동미용실",
     "place_name": "리안헤어 동탄2신도시영천점",
     "rank": 6,
@@ -52478,6 +53038,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:51"
+  },
+  {
+    "keyword": "동탄영천동미용실",
+    "place_name": "리안헤어 동탄2신도시영천점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:57"
   },
   {
     "keyword": "남가좌동미용실",
@@ -53670,6 +54240,16 @@
     "datetime": "2026-12-13 12:52"
   },
   {
+    "keyword": "남가좌동미용실",
+    "place_name": "리안헤어 명지대2호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:59"
+  },
+  {
     "keyword": "명지대미용실",
     "place_name": "리안헤어 명지대2호점",
     "rank": 4,
@@ -54768,6 +55348,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:52"
+  },
+  {
+    "keyword": "명지대미용실",
+    "place_name": "리안헤어 명지대2호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:59"
   },
   {
     "keyword": "서대문구미용실",
@@ -55950,6 +56540,16 @@
     "datetime": "2026-12-13 12:53"
   },
   {
+    "keyword": "서대문구미용실",
+    "place_name": "리안헤어 명지대2호점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:59"
+  },
+  {
     "keyword": "발산미용실",
     "place_name": "리안헤어 발산점",
     "rank": 108,
@@ -57108,6 +57708,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:54"
+  },
+  {
+    "keyword": "발산미용실",
+    "place_name": "리안헤어 발산점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:00"
   },
   {
     "keyword": "범어역미용실",
@@ -58280,6 +58890,16 @@
     "datetime": "2026-12-13 12:56"
   },
   {
+    "keyword": "범어역미용실",
+    "place_name": "리안헤어 범어점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:02"
+  },
+  {
     "keyword": "부평시장미용실",
     "place_name": "리안헤어 부평부흥로점",
     "rank": 18,
@@ -59440,6 +60060,16 @@
     "datetime": "2026-12-13 12:57"
   },
   {
+    "keyword": "부평시장미용실",
+    "place_name": "리안헤어 부평부흥로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:04"
+  },
+  {
     "keyword": "동작구미용실",
     "place_name": "리안헤어 성대시장점",
     "rank": 45,
@@ -60588,6 +61218,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:59"
+  },
+  {
+    "keyword": "동작구미용실",
+    "place_name": "리안헤어 성대시장점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:06"
   },
   {
     "keyword": "영덕동미용실",
@@ -61740,6 +62380,16 @@
     "datetime": "2026-12-13 13:00"
   },
   {
+    "keyword": "영덕동미용실",
+    "place_name": "리안헤어 용인흥덕점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:07"
+  },
+  {
     "keyword": "인하대미용실",
     "place_name": "리안헤어 용현점",
     "rank": null,
@@ -62888,6 +63538,16 @@
     "note": "5페이지·311건 검색 · 미발견 유사매장: 리안헤어 인하대역점, 리안헤어 인하대역점, 헤어",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:03"
+  },
+  {
+    "keyword": "인하대미용실",
+    "place_name": "리안헤어 용현점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·307건 검색 · 미발견 유사매장: 리안헤어 인하대역점, 헤어, 리안헤어 인천미추홀점",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:10"
   },
   {
     "keyword": "울산중구미용실",
@@ -64040,6 +64700,16 @@
     "datetime": "2026-12-13 13:04"
   },
   {
+    "keyword": "울산중구미용실",
+    "place_name": "리안헤어 울산성남점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:13"
+  },
+  {
     "keyword": "이수미용실",
     "place_name": "리안헤어 이수이마트점",
     "rank": 13,
@@ -65190,6 +65860,16 @@
     "datetime": "2026-12-13 13:05"
   },
   {
+    "keyword": "이수미용실",
+    "place_name": "리안헤어 이수이마트점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:24"
+  },
+  {
     "keyword": "인하대미용실",
     "place_name": "리안헤어 인천미추홀점",
     "rank": 287,
@@ -66278,6 +66958,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:07"
+  },
+  {
+    "keyword": "인하대미용실",
+    "place_name": "리안헤어 인천미추홀점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:25"
   },
   {
     "keyword": "인하대미용실",
@@ -67430,6 +68120,16 @@
     "datetime": "2026-12-13 13:09"
   },
   {
+    "keyword": "인하대미용실",
+    "place_name": "리안헤어 인하대역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:27"
+  },
+  {
     "keyword": "동탄카림미용실",
     "place_name": "리안헤어 제2동탄시범점",
     "rank": 7,
@@ -68568,6 +69268,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:10"
+  },
+  {
+    "keyword": "동탄카림미용실",
+    "place_name": "리안헤어 제2동탄시범점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:29"
   },
   {
     "keyword": "주안미용실",
@@ -69710,6 +70420,16 @@
     "datetime": "2026-12-13 13:13"
   },
   {
+    "keyword": "주안미용실",
+    "place_name": "리안헤어 주안시민공원역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:31"
+  },
+  {
     "keyword": "천호동미용실",
     "place_name": "리안헤어 천호역점",
     "rank": 271,
@@ -70850,6 +71570,16 @@
     "datetime": "2026-12-13 13:15"
   },
   {
+    "keyword": "천호동미용실",
+    "place_name": "리안헤어 천호역점",
+    "rank": 267,
+    "rank_with_ads": null,
+    "page": 4,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:34"
+  },
+  {
     "keyword": "범어역미용실",
     "place_name": "비욘드헤어",
     "rank": 25,
@@ -71898,6 +72628,16 @@
     "note": "5페이지·320건 검색 · 미발견",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:17"
+  },
+  {
+    "keyword": "범어역미용실",
+    "place_name": "비욘드헤어",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·320건 검색 · 미발견",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:38"
   },
   {
     "keyword": "부산서면미용실",
@@ -73030,6 +73770,16 @@
     "datetime": "2026-12-13 13:21"
   },
   {
+    "keyword": "부산서면미용실",
+    "place_name": "어썸헤어 서면점",
+    "rank": 66,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:42"
+  },
+  {
     "keyword": "부산영도미용실",
     "place_name": "어썸헤어바이명작",
     "rank": 8,
@@ -74158,6 +74908,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:23"
+  },
+  {
+    "keyword": "부산영도미용실",
+    "place_name": "어썸헤어바이명작",
+    "rank": 9,
+    "rank_with_ads": 2,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:44"
   },
   {
     "keyword": "부평구미용실",
@@ -75320,6 +76080,16 @@
     "datetime": "2026-12-13 13:24"
   },
   {
+    "keyword": "부평구미용실",
+    "place_name": "리안헤어 부평역점",
+    "rank": 35,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:45"
+  },
+  {
     "keyword": "부평미용실",
     "place_name": "리안헤어 부평역점",
     "rank": 39,
@@ -76478,6 +77248,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:24"
+  },
+  {
+    "keyword": "부평미용실",
+    "place_name": "리안헤어 부평역점",
+    "rank": 35,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:45"
   },
   {
     "keyword": "부평역미용실",
@@ -77640,6 +78420,16 @@
     "datetime": "2026-12-13 13:24"
   },
   {
+    "keyword": "부평역미용실",
+    "place_name": "리안헤어 부평역점",
+    "rank": 23,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:46"
+  },
+  {
     "keyword": "서창동미용실",
     "place_name": "리안헤어 서창2지구점",
     "rank": 12,
@@ -78788,6 +79578,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:25"
+  },
+  {
+    "keyword": "서창동미용실",
+    "place_name": "리안헤어 서창2지구점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:47"
   },
   {
     "keyword": "서창2지구미용실",
@@ -79940,6 +80740,16 @@
     "datetime": "2026-12-13 13:25"
   },
   {
+    "keyword": "서창2지구미용실",
+    "place_name": "리안헤어 서창2지구점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:47"
+  },
+  {
     "keyword": "신흥동미용실",
     "place_name": "리안헤어 신흥역점",
     "rank": 4,
@@ -81078,6 +81888,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:26"
+  },
+  {
+    "keyword": "신흥동미용실",
+    "place_name": "리안헤어 신흥역점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:48"
   },
   {
     "keyword": "신흥역미용실",
@@ -82220,6 +83040,16 @@
     "datetime": "2026-12-13 13:26"
   },
   {
+    "keyword": "신흥역미용실",
+    "place_name": "리안헤어 신흥역점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:48"
+  },
+  {
     "keyword": "간석동미용실",
     "place_name": "리안헤어 간석점",
     "rank": 16,
@@ -83360,6 +84190,16 @@
     "datetime": "2026-12-13 13:27"
   },
   {
+    "keyword": "간석동미용실",
+    "place_name": "리안헤어 간석점",
+    "rank": 44,
+    "rank_with_ads": 37,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:49"
+  },
+  {
     "keyword": "구월동미용실",
     "place_name": "리안헤어 구월동점",
     "rank": 12,
@@ -84498,6 +85338,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:28"
+  },
+  {
+    "keyword": "구월동미용실",
+    "place_name": "리안헤어 구월동점",
+    "rank": 13,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:50"
   },
   {
     "keyword": "모래내시장역미용실",
@@ -85650,6 +86500,16 @@
     "datetime": "2026-12-13 13:28"
   },
   {
+    "keyword": "모래내시장역미용실",
+    "place_name": "리안헤어 구월동점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:50"
+  },
+  {
     "keyword": "구미미용실",
     "place_name": "리안헤어 구미송정형곡점",
     "rank": 51,
@@ -86778,6 +87638,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:29"
+  },
+  {
+    "keyword": "구미미용실",
+    "place_name": "리안헤어 구미송정형곡점",
+    "rank": 30,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:51"
   },
   {
     "keyword": "송정동미용실",
@@ -87910,6 +88780,16 @@
     "datetime": "2026-12-13 13:30"
   },
   {
+    "keyword": "송정동미용실",
+    "place_name": "리안헤어 구미송정형곡점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:51"
+  },
+  {
     "keyword": "형곡동미용실",
     "place_name": "리안헤어 구미송정형곡점",
     "rank": 166,
@@ -89038,6 +89918,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:30"
+  },
+  {
+    "keyword": "형곡동미용실",
+    "place_name": "리안헤어 구미송정형곡점",
+    "rank": 162,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:51"
   },
   {
     "keyword": "부천미용실",
@@ -90170,6 +91060,16 @@
     "datetime": "2026-12-13 13:32"
   },
   {
+    "keyword": "부천미용실",
+    "place_name": "리안헤어 부천역점",
+    "rank": 146,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:53"
+  },
+  {
     "keyword": "심곡동미용실",
     "place_name": "리안헤어 부천역점",
     "rank": 14,
@@ -91300,6 +92200,16 @@
     "datetime": "2026-12-13 13:32"
   },
   {
+    "keyword": "심곡동미용실",
+    "place_name": "리안헤어 부천역점",
+    "rank": 20,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:53"
+  },
+  {
     "keyword": "부천역미용실",
     "place_name": "리안헤어 부천역점",
     "rank": 15,
@@ -92428,6 +93338,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:32"
+  },
+  {
+    "keyword": "부천역미용실",
+    "place_name": "리안헤어 부천역점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:54"
   },
   {
     "keyword": "용현동미용실",
@@ -93600,6 +94520,16 @@
     "datetime": "2026-12-13 13:07"
   },
   {
+    "keyword": "용현동미용실",
+    "place_name": "리안헤어 인천미추홀점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:25"
+  },
+  {
     "keyword": "숭의역미용실",
     "place_name": "리안헤어 인천미추홀점",
     "rank": 36,
@@ -94768,6 +95698,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:08"
+  },
+  {
+    "keyword": "숭의역미용실",
+    "place_name": "리안헤어 인천미추홀점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:26"
   },
   {
     "keyword": "광명미용실",
@@ -95960,6 +96900,16 @@
     "datetime": "2026-12-13 12:46"
   },
   {
+    "keyword": "광명미용실",
+    "place_name": "리안헤어 광명사거리역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:50"
+  },
+  {
     "keyword": "광명사거리역미용실",
     "place_name": "리안헤어 광명사거리역점",
     "rank": 1,
@@ -97150,6 +98100,16 @@
     "datetime": "2026-12-13 12:46"
   },
   {
+    "keyword": "광명사거리역미용실",
+    "place_name": "리안헤어 광명사거리역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:50"
+  },
+  {
     "keyword": "영종도미용실",
     "place_name": "리안헤어 영종하늘도시점",
     "rank": 5,
@@ -98278,6 +99238,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:33"
+  },
+  {
+    "keyword": "영종도미용실",
+    "place_name": "리안헤어 영종하늘도시점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:55"
   },
   {
     "keyword": "영종하늘도시미용실",
@@ -99410,6 +100380,16 @@
     "datetime": "2026-12-13 13:33"
   },
   {
+    "keyword": "영종하늘도시미용실",
+    "place_name": "리안헤어 영종하늘도시점",
+    "rank": 16,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:55"
+  },
+  {
     "keyword": "중산동미용실",
     "place_name": "리안헤어 영종하늘도시점",
     "rank": 3,
@@ -100538,6 +101518,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:33"
+  },
+  {
+    "keyword": "중산동미용실",
+    "place_name": "리안헤어 영종하늘도시점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:55"
   },
   {
     "keyword": "이수역미용실",
@@ -101710,6 +102700,16 @@
     "datetime": "2026-12-13 13:06"
   },
   {
+    "keyword": "이수역미용실",
+    "place_name": "리안헤어 이수이마트점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:24"
+  },
+  {
     "keyword": "덕양구미용실",
     "place_name": "리안헤어 행신역2호점",
     "rank": 55,
@@ -102828,6 +103828,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:35"
+  },
+  {
+    "keyword": "덕양구미용실",
+    "place_name": "리안헤어 행신역2호점",
+    "rank": 151,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:56"
   },
   {
     "keyword": "행신동미용실",
@@ -103950,6 +104960,16 @@
     "datetime": "2026-12-13 13:35"
   },
   {
+    "keyword": "행신동미용실",
+    "place_name": "리안헤어 행신역2호점",
+    "rank": 19,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:57"
+  },
+  {
     "keyword": "행신역미용실",
     "place_name": "리안헤어 행신역2호점",
     "rank": 8,
@@ -105068,6 +106088,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:35"
+  },
+  {
+    "keyword": "행신역미용실",
+    "place_name": "리안헤어 행신역2호점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:57"
   },
   {
     "keyword": "범어동미용실",
@@ -106218,6 +107248,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:56"
+  },
+  {
+    "keyword": "범어동미용실",
+    "place_name": "리안헤어 범어점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:02"
   },
   {
     "keyword": "도곡동미용실",
@@ -107410,6 +108450,16 @@
     "datetime": "2026-12-13 12:41"
   },
   {
+    "keyword": "도곡동미용실",
+    "place_name": "리안헤어 강남양재역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:45"
+  },
+  {
     "keyword": "양재역미용실",
     "place_name": "리안헤어 강남양재역점",
     "rank": 15,
@@ -108600,6 +109650,16 @@
     "datetime": "2026-12-13 12:42"
   },
   {
+    "keyword": "양재역미용실",
+    "place_name": "리안헤어 강남양재역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:45"
+  },
+  {
     "keyword": "양천구미용실",
     "place_name": "리안헤어 목동파리공원점",
     "rank": 34,
@@ -109718,6 +110778,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:36"
+  },
+  {
+    "keyword": "양천구미용실",
+    "place_name": "리안헤어 목동파리공원점",
+    "rank": 13,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:58"
   },
   {
     "keyword": "목동미용실",
@@ -110840,6 +111910,16 @@
     "datetime": "2026-12-13 13:36"
   },
   {
+    "keyword": "목동미용실",
+    "place_name": "리안헤어 목동파리공원점",
+    "rank": 11,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:58"
+  },
+  {
     "keyword": "파리공원미용실",
     "place_name": "리안헤어 목동파리공원점",
     "rank": 1,
@@ -111958,6 +113038,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:36"
+  },
+  {
+    "keyword": "파리공원미용실",
+    "place_name": "리안헤어 목동파리공원점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:58"
   },
   {
     "keyword": "음성군미용실",
@@ -113080,6 +114170,16 @@
     "datetime": "2026-12-13 13:37"
   },
   {
+    "keyword": "음성군미용실",
+    "place_name": "리안헤어 금왕점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:59"
+  },
+  {
     "keyword": "금왕미용실",
     "place_name": "리안헤어 금왕점",
     "rank": 1,
@@ -114198,6 +115298,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:37"
+  },
+  {
+    "keyword": "금왕미용실",
+    "place_name": "리안헤어 금왕점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:59"
   },
   {
     "keyword": "금왕읍미용실",
@@ -115320,6 +116430,16 @@
     "datetime": "2026-12-13 13:37"
   },
   {
+    "keyword": "금왕읍미용실",
+    "place_name": "리안헤어 금왕점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:59"
+  },
+  {
     "keyword": "성북구미용실",
     "place_name": "리안헤어 성신여대점",
     "rank": 28,
@@ -116438,6 +117558,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:39"
+  },
+  {
+    "keyword": "성북구미용실",
+    "place_name": "리안헤어 성신여대점",
+    "rank": 65,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:00"
   },
   {
     "keyword": "동선동미용실",
@@ -117560,6 +118690,16 @@
     "datetime": "2026-12-13 13:39"
   },
   {
+    "keyword": "동선동미용실",
+    "place_name": "리안헤어 성신여대점",
+    "rank": 29,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:00"
+  },
+  {
     "keyword": "성신여대미용실",
     "place_name": "리안헤어 성신여대점",
     "rank": 16,
@@ -118678,6 +119818,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:39"
+  },
+  {
+    "keyword": "성신여대미용실",
+    "place_name": "리안헤어 성신여대점",
+    "rank": 34,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:00"
   },
   {
     "keyword": "인천청라미용실",
@@ -119800,6 +120950,16 @@
     "datetime": "2026-12-13 13:40"
   },
   {
+    "keyword": "인천청라미용실",
+    "place_name": "리안헤어 청라호수공원점",
+    "rank": 13,
+    "rank_with_ads": 9,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:01"
+  },
+  {
     "keyword": "청라미용실",
     "place_name": "리안헤어 청라호수공원점",
     "rank": 34,
@@ -120828,6 +121988,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:40"
+  },
+  {
+    "keyword": "청라미용실",
+    "place_name": "리안헤어 청라호수공원점",
+    "rank": 13,
+    "rank_with_ads": 10,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:02"
   },
   {
     "keyword": "청라호수공원미용실",
@@ -121960,6 +123130,16 @@
     "datetime": "2026-12-13 13:40"
   },
   {
+    "keyword": "청라호수공원미용실",
+    "place_name": "리안헤어 청라호수공원점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "키워드 검색 불가 (네이버 플레이스 목록 없음)",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:02"
+  },
+  {
     "keyword": "계양구미용실",
     "place_name": "리안헤어 작전역점",
     "rank": 11,
@@ -123080,6 +124260,16 @@
     "datetime": "2026-12-13 13:41"
   },
   {
+    "keyword": "계양구미용실",
+    "place_name": "리안헤어 작전역점",
+    "rank": 18,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:03"
+  },
+  {
     "keyword": "작전동미용실",
     "place_name": "리안헤어 작전역점",
     "rank": 1,
@@ -124198,6 +125388,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:41"
+  },
+  {
+    "keyword": "작전동미용실",
+    "place_name": "리안헤어 작전역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:03"
   },
   {
     "keyword": "작전역미용실",
@@ -125330,6 +126530,16 @@
     "datetime": "2026-12-13 13:41"
   },
   {
+    "keyword": "작전역미용실",
+    "place_name": "리안헤어 작전역점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:03"
+  },
+  {
     "keyword": "강서구미용실",
     "place_name": "리안헤어 화곡역점",
     "rank": 77,
@@ -126448,6 +127658,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:43"
+  },
+  {
+    "keyword": "강서구미용실",
+    "place_name": "리안헤어 화곡역점",
+    "rank": 92,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:04"
   },
   {
     "keyword": "화곡동미용실",
@@ -127570,6 +128790,16 @@
     "datetime": "2026-12-13 13:43"
   },
   {
+    "keyword": "화곡동미용실",
+    "place_name": "리안헤어 화곡역점",
+    "rank": 25,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:04"
+  },
+  {
     "keyword": "화곡역미용실",
     "place_name": "리안헤어 화곡역점",
     "rank": 8,
@@ -128688,6 +129918,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:43"
+  },
+  {
+    "keyword": "화곡역미용실",
+    "place_name": "리안헤어 화곡역점",
+    "rank": 16,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:04"
   },
   {
     "keyword": "강서구미용실",
@@ -129810,6 +131050,16 @@
     "datetime": "2026-12-13 13:44"
   },
   {
+    "keyword": "강서구미용실",
+    "place_name": "리안헤어 가양자이타워점",
+    "rank": 55,
+    "rank_with_ads": 27,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:06"
+  },
+  {
     "keyword": "가양동미용실",
     "place_name": "리안헤어 가양자이타워점",
     "rank": 2,
@@ -130930,6 +132180,16 @@
     "datetime": "2026-12-13 13:44"
   },
   {
+    "keyword": "가양동미용실",
+    "place_name": "리안헤어 가양자이타워점",
+    "rank": 2,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:06"
+  },
+  {
     "keyword": "가양역미용실",
     "place_name": "리안헤어 가양자이타워점",
     "rank": 3,
@@ -132048,6 +133308,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:44"
+  },
+  {
+    "keyword": "가양역미용실",
+    "place_name": "리안헤어 가양자이타워점",
+    "rank": 2,
+    "rank_with_ads": 3,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:06"
   },
   {
     "keyword": "대학로미용실",
@@ -133230,6 +134500,16 @@
     "datetime": "2026-12-13 12:50"
   },
   {
+    "keyword": "대학로미용실",
+    "place_name": "리안헤어 대학로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:55"
+  },
+  {
     "keyword": "혜화역미용실",
     "place_name": "리안헤어 대학로점",
     "rank": 6,
@@ -134408,6 +135688,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:50"
+  },
+  {
+    "keyword": "혜화역미용실",
+    "place_name": "리안헤어 대학로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:55"
   },
   {
     "keyword": "검단미용실",
@@ -135630,6 +136920,16 @@
     "datetime": "2026-12-13 12:23"
   },
   {
+    "keyword": "검단미용실",
+    "place_name": "리안헤어 검단문화체육센터점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:24"
+  },
+  {
     "keyword": "불로동미용실",
     "place_name": "리안헤어 검단문화체육센터점",
     "rank": 2,
@@ -136850,6 +138150,16 @@
     "datetime": "2026-12-13 12:23"
   },
   {
+    "keyword": "불로동미용실",
+    "place_name": "리안헤어 검단문화체육센터점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:24"
+  },
+  {
     "keyword": "청주미용실",
     "place_name": "리안헤어 청주지웰시티점",
     "rank": 104,
@@ -137968,6 +139278,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:46"
+  },
+  {
+    "keyword": "청주미용실",
+    "place_name": "리안헤어 청주지웰시티점",
+    "rank": 140,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:07"
   },
   {
     "keyword": "복대동미용실",
@@ -139090,6 +140410,16 @@
     "datetime": "2026-12-13 13:46"
   },
   {
+    "keyword": "복대동미용실",
+    "place_name": "리안헤어 청주지웰시티점",
+    "rank": 12,
+    "rank_with_ads": 11,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:07"
+  },
+  {
     "keyword": "지웰시티미용실",
     "place_name": "리안헤어 청주지웰시티점",
     "rank": 11,
@@ -140208,6 +141538,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:46"
+  },
+  {
+    "keyword": "지웰시티미용실",
+    "place_name": "리안헤어 청주지웰시티점",
+    "rank": 10,
+    "rank_with_ads": 10,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:07"
   },
   {
     "keyword": "은평구미용실",
@@ -141330,6 +142670,16 @@
     "datetime": "2026-12-13 13:47"
   },
   {
+    "keyword": "은평구미용실",
+    "place_name": "리안헤어 구파발역점",
+    "rank": 32,
+    "rank_with_ads": 3,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:08"
+  },
+  {
     "keyword": "진관동미용실",
     "place_name": "리안헤어 구파발역점",
     "rank": 8,
@@ -142448,6 +143798,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:47"
+  },
+  {
+    "keyword": "진관동미용실",
+    "place_name": "리안헤어 구파발역점",
+    "rank": 10,
+    "rank_with_ads": 3,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:09"
   },
   {
     "keyword": "구파발역미용실",
@@ -143570,6 +144930,16 @@
     "datetime": "2026-12-13 13:47"
   },
   {
+    "keyword": "구파발역미용실",
+    "place_name": "리안헤어 구파발역점",
+    "rank": 15,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:09"
+  },
+  {
     "keyword": "마포구미용실",
     "place_name": "리안헤어 마포역점",
     "rank": 154,
@@ -144688,6 +146058,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:49"
+  },
+  {
+    "keyword": "마포구미용실",
+    "place_name": "리안헤어 마포역점",
+    "rank": null,
+    "rank_with_ads": 21,
+    "page": null,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:11"
   },
   {
     "keyword": "마포미용실",
@@ -145810,6 +147190,16 @@
     "datetime": "2026-12-13 13:51"
   },
   {
+    "keyword": "마포미용실",
+    "place_name": "리안헤어 마포역점",
+    "rank": null,
+    "rank_with_ads": 43,
+    "page": null,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:13"
+  },
+  {
     "keyword": "마포역미용실",
     "place_name": "리안헤어 마포역점",
     "rank": 6,
@@ -146928,6 +148318,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:51"
+  },
+  {
+    "keyword": "마포역미용실",
+    "place_name": "리안헤어 마포역점",
+    "rank": 23,
+    "rank_with_ads": 3,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:13"
   },
   {
     "keyword": "청주미용실",
@@ -148050,6 +149450,16 @@
     "datetime": "2026-12-13 13:52"
   },
   {
+    "keyword": "청주미용실",
+    "place_name": "리안헤어 모충동 서원대점",
+    "rank": 123,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:14"
+  },
+  {
     "keyword": "모충동미용실",
     "place_name": "리안헤어 모충동 서원대점",
     "rank": 4,
@@ -149168,6 +150578,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:52"
+  },
+  {
+    "keyword": "모충동미용실",
+    "place_name": "리안헤어 모충동 서원대점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:14"
   },
   {
     "keyword": "서원대미용실",
@@ -150290,6 +151710,16 @@
     "datetime": "2026-12-13 13:52"
   },
   {
+    "keyword": "서원대미용실",
+    "place_name": "리안헤어 모충동 서원대점",
+    "rank": 11,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:14"
+  },
+  {
     "keyword": "검단미용실",
     "place_name": "리안헤어 마전역점",
     "rank": 29,
@@ -151408,6 +152838,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:54"
+  },
+  {
+    "keyword": "검단미용실",
+    "place_name": "리안헤어 마전역점",
+    "rank": 88,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:16"
   },
   {
     "keyword": "마전동미용실",
@@ -152530,6 +153970,16 @@
     "datetime": "2026-12-13 13:54"
   },
   {
+    "keyword": "마전동미용실",
+    "place_name": "리안헤어 마전역점",
+    "rank": 27,
+    "rank_with_ads": 10,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:16"
+  },
+  {
     "keyword": "마전역미용실",
     "place_name": "리안헤어 마전역점",
     "rank": 2,
@@ -153648,6 +155098,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:54"
+  },
+  {
+    "keyword": "마전역미용실",
+    "place_name": "리안헤어 마전역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "키워드 검색 불가 (네이버 플레이스 목록 없음)",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:16"
   },
   {
     "keyword": "부천소사미용실",
@@ -154770,6 +156230,16 @@
     "datetime": "2026-12-13 13:55"
   },
   {
+    "keyword": "부천소사미용실",
+    "place_name": "리안헤어 소사역점",
+    "rank": 40,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:17"
+  },
+  {
     "keyword": "소사본동미용실",
     "place_name": "리안헤어 소사역점",
     "rank": 10,
@@ -155888,6 +157358,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:55"
+  },
+  {
+    "keyword": "소사본동미용실",
+    "place_name": "리안헤어 소사역점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:17"
   },
   {
     "keyword": "소사역미용실",
@@ -157010,6 +158490,16 @@
     "datetime": "2026-12-13 13:55"
   },
   {
+    "keyword": "소사역미용실",
+    "place_name": "리안헤어 소사역점",
+    "rank": 7,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:17"
+  },
+  {
     "keyword": "광명미용실",
     "place_name": "리안헤어 철산자이브리에르점",
     "rank": 21,
@@ -158118,6 +159608,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:56"
+  },
+  {
+    "keyword": "광명미용실",
+    "place_name": "리안헤어 철산자이브리에르점",
+    "rank": 42,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:18"
   },
   {
     "keyword": "광명철산미용실",
@@ -159230,6 +160730,16 @@
     "datetime": "2026-12-13 13:56"
   },
   {
+    "keyword": "광명철산미용실",
+    "place_name": "리안헤어 철산자이브리에르점",
+    "rank": 22,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:19"
+  },
+  {
     "keyword": "철산동미용실",
     "place_name": "리안헤어 철산자이브리에르점",
     "rank": 12,
@@ -160338,6 +161848,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:56"
+  },
+  {
+    "keyword": "철산동미용실",
+    "place_name": "리안헤어 철산자이브리에르점",
+    "rank": 22,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:19"
   },
   {
     "keyword": "부평미용실",
@@ -161520,6 +163040,16 @@
     "datetime": "2026-12-13 12:58"
   },
   {
+    "keyword": "부평미용실",
+    "place_name": "리안헤어 부평부흥로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:04"
+  },
+  {
     "keyword": "부평동미용실",
     "place_name": "리안헤어 부평부흥로점",
     "rank": 57,
@@ -162700,6 +164230,16 @@
     "datetime": "2026-12-13 12:58"
   },
   {
+    "keyword": "부평동미용실",
+    "place_name": "리안헤어 부평부흥로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:04"
+  },
+  {
     "keyword": "청주미용실",
     "place_name": "리안헤어 오창점",
     "rank": 23,
@@ -163808,6 +165348,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:58"
+  },
+  {
+    "keyword": "청주미용실",
+    "place_name": "리안헤어 오창점",
+    "rank": 114,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:20"
   },
   {
     "keyword": "오창미용실",
@@ -164920,6 +166470,16 @@
     "datetime": "2026-12-13 13:58"
   },
   {
+    "keyword": "오창미용실",
+    "place_name": "리안헤어 오창점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:20"
+  },
+  {
     "keyword": "오창읍미용실",
     "place_name": "리안헤어 오창점",
     "rank": 1,
@@ -166028,6 +167588,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:58"
+  },
+  {
+    "keyword": "오창읍미용실",
+    "place_name": "리안헤어 오창점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:20"
   },
   {
     "keyword": "주안동미용실",
@@ -167190,6 +168760,16 @@
     "datetime": "2026-12-13 13:13"
   },
   {
+    "keyword": "주안동미용실",
+    "place_name": "리안헤어 주안시민공원역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:31"
+  },
+  {
     "keyword": "시민공원역미용실",
     "place_name": "리안헤어 주안시민공원역점",
     "rank": 19,
@@ -168350,6 +169930,16 @@
     "datetime": "2026-12-13 13:13"
   },
   {
+    "keyword": "시민공원역미용실",
+    "place_name": "리안헤어 주안시민공원역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:31"
+  },
+  {
     "keyword": "부천소사미용실",
     "place_name": "리안헤어 소사범박점",
     "rank": 189,
@@ -169458,6 +171048,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:59"
+  },
+  {
+    "keyword": "부천소사미용실",
+    "place_name": "리안헤어 소사범박점",
+    "rank": 22,
+    "rank_with_ads": 21,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:21"
   },
   {
     "keyword": "범박동미용실",
@@ -170570,6 +172170,16 @@
     "datetime": "2026-12-13 13:59"
   },
   {
+    "keyword": "범박동미용실",
+    "place_name": "리안헤어 소사범박점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:21"
+  },
+  {
     "keyword": "범박미용실",
     "place_name": "리안헤어 소사범박점",
     "rank": 10,
@@ -171678,6 +173288,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:59"
+  },
+  {
+    "keyword": "범박미용실",
+    "place_name": "리안헤어 소사범박점",
+    "rank": 2,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:21"
   },
   {
     "keyword": "응암역미용실",
@@ -172790,6 +174410,16 @@
     "datetime": "2026-12-13 14:00"
   },
   {
+    "keyword": "응암역미용실",
+    "place_name": "보그헤어 응암역2호점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:22"
+  },
+  {
     "keyword": "구로구미용실",
     "place_name": "리안헤어 오류점",
     "rank": 22,
@@ -173900,6 +175530,16 @@
     "datetime": "2026-12-13 14:01"
   },
   {
+    "keyword": "구로구미용실",
+    "place_name": "리안헤어 오류점",
+    "rank": 18,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:24"
+  },
+  {
     "keyword": "오류동미용실",
     "place_name": "리안헤어 오류점",
     "rank": 2,
@@ -174998,6 +176638,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:01"
+  },
+  {
+    "keyword": "오류동미용실",
+    "place_name": "리안헤어 오류점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:24"
   },
   {
     "keyword": "오류동역미용실",
@@ -176100,6 +177750,16 @@
     "datetime": "2026-12-13 14:01"
   },
   {
+    "keyword": "오류동역미용실",
+    "place_name": "리안헤어 오류점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:24"
+  },
+  {
     "keyword": "분당미용실",
     "place_name": "리안헤어 야탑점",
     "rank": 67,
@@ -177198,6 +178858,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:02"
+  },
+  {
+    "keyword": "분당미용실",
+    "place_name": "리안헤어 야탑점",
+    "rank": 33,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:25"
   },
   {
     "keyword": "분당야탑미용실",
@@ -178300,6 +179970,16 @@
     "datetime": "2026-12-13 14:02"
   },
   {
+    "keyword": "분당야탑미용실",
+    "place_name": "리안헤어 야탑점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:25"
+  },
+  {
     "keyword": "야탑역미용실",
     "place_name": "리안헤어 야탑점",
     "rank": 8,
@@ -179348,6 +181028,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:02"
+  },
+  {
+    "keyword": "야탑역미용실",
+    "place_name": "리안헤어 야탑점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:25"
   },
   {
     "keyword": "기흥구미용실",
@@ -180520,6 +182210,16 @@
     "datetime": "2026-12-13 13:01"
   },
   {
+    "keyword": "기흥구미용실",
+    "place_name": "리안헤어 용인흥덕점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:07"
+  },
+  {
     "keyword": "용인흥덕미용실",
     "place_name": "리안헤어 용인흥덕점",
     "rank": 12,
@@ -181690,6 +183390,16 @@
     "datetime": "2026-12-13 13:01"
   },
   {
+    "keyword": "용인흥덕미용실",
+    "place_name": "리안헤어 용인흥덕점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:07"
+  },
+  {
     "keyword": "천호동미용실",
     "place_name": "H STYLE헤어살롱 강동역점",
     "rank": 73,
@@ -182840,6 +184550,16 @@
     "datetime": "2026-12-13 12:20"
   },
   {
+    "keyword": "천호동미용실",
+    "place_name": "H STYLE헤어살롱 강동역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:23"
+  },
+  {
     "keyword": "강동역미용실",
     "place_name": "H STYLE헤어살롱 강동역점",
     "rank": 34,
@@ -183988,6 +185708,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:20"
+  },
+  {
+    "keyword": "강동역미용실",
+    "place_name": "H STYLE헤어살롱 강동역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:23"
   },
   {
     "keyword": "천호미용실",
@@ -185150,6 +186880,16 @@
     "datetime": "2026-12-13 13:15"
   },
   {
+    "keyword": "천호미용실",
+    "place_name": "리안헤어 천호역점",
+    "rank": 25,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:34"
+  },
+  {
     "keyword": "천호역미용실",
     "place_name": "리안헤어 천호역점",
     "rank": 19,
@@ -186310,6 +188050,16 @@
     "datetime": "2026-12-13 13:15"
   },
   {
+    "keyword": "천호역미용실",
+    "place_name": "리안헤어 천호역점",
+    "rank": 25,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:34"
+  },
+  {
     "keyword": "광주서구미용실",
     "place_name": "리안헤어 상무점",
     "rank": null,
@@ -187408,6 +189158,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:04"
+  },
+  {
+    "keyword": "광주서구미용실",
+    "place_name": "리안헤어 상무점",
+    "rank": 200,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:27"
   },
   {
     "keyword": "상무지구미용실",
@@ -188510,6 +190270,16 @@
     "datetime": "2026-12-13 14:05"
   },
   {
+    "keyword": "상무지구미용실",
+    "place_name": "리안헤어 상무점",
+    "rank": 91,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:27"
+  },
+  {
     "keyword": "치평동미용실",
     "place_name": "리안헤어 상무점",
     "rank": null,
@@ -189610,6 +191380,16 @@
     "datetime": "2026-12-13 14:05"
   },
   {
+    "keyword": "치평동미용실",
+    "place_name": "리안헤어 상무점",
+    "rank": 94,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:28"
+  },
+  {
     "keyword": "광교미용실",
     "place_name": "리안헤어 광교에듀타운점",
     "rank": 202,
@@ -190708,6 +192488,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:07"
+  },
+  {
+    "keyword": "광교미용실",
+    "place_name": "리안헤어 광교에듀타운점",
+    "rank": 197,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:29"
   },
   {
     "keyword": "이의동미용실",
@@ -191820,6 +193610,16 @@
     "datetime": "2026-12-13 14:07"
   },
   {
+    "keyword": "이의동미용실",
+    "place_name": "리안헤어 광교에듀타운점",
+    "rank": 114,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:30"
+  },
+  {
     "keyword": "과천미용실",
     "place_name": "리안헤어 과천지식정보타운역점",
     "rank": 10,
@@ -192908,6 +194708,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:08"
+  },
+  {
+    "keyword": "과천미용실",
+    "place_name": "리안헤어 과천지식정보타운역점",
+    "rank": 10,
+    "rank_with_ads": 3,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:31"
   },
   {
     "keyword": "갈현동미용실",
@@ -194000,6 +195810,16 @@
     "datetime": "2026-12-13 14:08"
   },
   {
+    "keyword": "갈현동미용실",
+    "place_name": "리안헤어 과천지식정보타운역점",
+    "rank": 1,
+    "rank_with_ads": 2,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:31"
+  },
+  {
     "keyword": "지정타미용실",
     "place_name": "리안헤어 과천지식정보타운역점",
     "rank": 1,
@@ -195088,6 +196908,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:08"
+  },
+  {
+    "keyword": "지정타미용실",
+    "place_name": "리안헤어 과천지식정보타운역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:31"
   },
   {
     "keyword": "평택미용실",
@@ -196340,6 +198170,16 @@
     "datetime": "2026-12-13 12:18"
   },
   {
+    "keyword": "평택미용실",
+    "place_name": "리안헤어 평택용죽점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:21"
+  },
+  {
     "keyword": "용이동미용실",
     "place_name": "리안헤어 평택용죽점",
     "rank": 1,
@@ -197550,6 +199390,16 @@
     "datetime": "2026-12-13 12:18"
   },
   {
+    "keyword": "용이동미용실",
+    "place_name": "리안헤어 평택용죽점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:21"
+  },
+  {
     "keyword": "수원정자동미용실",
     "place_name": "리안헤어 수원정자sk뷰점",
     "rank": 13,
@@ -198718,6 +200568,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:34"
+  },
+  {
+    "keyword": "수원정자동미용실",
+    "place_name": "리안헤어 수원정자sk뷰점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:35"
   },
   {
     "keyword": "정자SK뷰미용실",
@@ -199920,6 +201780,16 @@
     "datetime": "2026-12-13 12:34"
   },
   {
+    "keyword": "정자SK뷰미용실",
+    "place_name": "리안헤어 수원정자sk뷰점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:35"
+  },
+  {
     "keyword": "강서구미용실",
     "place_name": "리안헤어 우장산역점",
     "rank": null,
@@ -201010,6 +202880,16 @@
     "datetime": "2026-12-13 14:09"
   },
   {
+    "keyword": "강서구미용실",
+    "place_name": "리안헤어 우장산역점",
+    "rank": 94,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:32"
+  },
+  {
     "keyword": "우장산미용실",
     "place_name": "리안헤어 우장산역점",
     "rank": 16,
@@ -202030,6 +203910,16 @@
     "datetime": "2026-12-13 14:10"
   },
   {
+    "keyword": "우장산미용실",
+    "place_name": "리안헤어 우장산역점",
+    "rank": 19,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:32"
+  },
+  {
     "keyword": "우장산역미용실",
     "place_name": "리안헤어 우장산역점",
     "rank": 4,
@@ -203028,6 +204918,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:10"
+  },
+  {
+    "keyword": "우장산역미용실",
+    "place_name": "리안헤어 우장산역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:33"
   },
   {
     "keyword": "수원미용실",
@@ -204120,6 +206020,16 @@
     "datetime": "2026-12-13 14:11"
   },
   {
+    "keyword": "수원미용실",
+    "place_name": "리안헤어 오목천역점",
+    "rank": 191,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:34"
+  },
+  {
     "keyword": "오목천동미용실",
     "place_name": "리안헤어 오목천역점",
     "rank": 1,
@@ -205210,6 +207120,16 @@
     "datetime": "2026-12-13 14:11"
   },
   {
+    "keyword": "오목천동미용실",
+    "place_name": "리안헤어 오목천역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:34"
+  },
+  {
     "keyword": "오목천역미용실",
     "place_name": "리안헤어 오목천역점",
     "rank": 1,
@@ -206298,6 +208218,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:12"
+  },
+  {
+    "keyword": "오목천역미용실",
+    "place_name": "리안헤어 오목천역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:34"
   },
   {
     "keyword": "서초동미용실",
@@ -207550,6 +209480,16 @@
     "datetime": "2026-12-13 12:21"
   },
   {
+    "keyword": "서초동미용실",
+    "place_name": "리안헤어 강남역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_NAME_NOT_RESOLVED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not avail",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:22"
+  },
+  {
     "keyword": "강남역미용실",
     "place_name": "리안헤어 강남역점",
     "rank": null,
@@ -208790,6 +210730,16 @@
     "datetime": "2026-12-13 12:21"
   },
   {
+    "keyword": "강남역미용실",
+    "place_name": "리안헤어 강남역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_NAME_NOT_RESOLVED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not avail",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:22"
+  },
+  {
     "keyword": "양천구미용실",
     "place_name": "리안헤어 목동신트리공원점",
     "rank": 32,
@@ -209990,6 +211940,16 @@
     "datetime": "2026-12-13 12:31"
   },
   {
+    "keyword": "양천구미용실",
+    "place_name": "리안헤어 목동신트리공원점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:31"
+  },
+  {
     "keyword": "신정동미용실",
     "place_name": "리안헤어 목동신트리공원점",
     "rank": 12,
@@ -211188,6 +213148,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:31"
+  },
+  {
+    "keyword": "신정동미용실",
+    "place_name": "리안헤어 목동신트리공원점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:31"
   },
   {
     "keyword": "광주북구미용실",
@@ -212410,6 +214380,16 @@
     "datetime": "2026-12-13 12:26"
   },
   {
+    "keyword": "광주북구미용실",
+    "place_name": "리안헤어 광주용봉점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:26"
+  },
+  {
     "keyword": "용봉동미용실",
     "place_name": "리안헤어 광주용봉점",
     "rank": 46,
@@ -213620,6 +215600,16 @@
     "datetime": "2026-12-13 12:26"
   },
   {
+    "keyword": "용봉동미용실",
+    "place_name": "리안헤어 광주용봉점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:26"
+  },
+  {
     "keyword": "광주광산구미용실",
     "place_name": "리안헤어 하남2지구점",
     "rank": 46,
@@ -214708,6 +216698,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:13"
+  },
+  {
+    "keyword": "광주광산구미용실",
+    "place_name": "리안헤어 하남2지구점",
+    "rank": 70,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:36"
   },
   {
     "keyword": "하남동미용실",
@@ -215810,6 +217810,16 @@
     "datetime": "2026-12-13 14:13"
   },
   {
+    "keyword": "하남동미용실",
+    "place_name": "리안헤어 하남2지구점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:36"
+  },
+  {
     "keyword": "하남2지구미용실",
     "place_name": "리안헤어 하남2지구점",
     "rank": 1,
@@ -216910,6 +218920,16 @@
     "datetime": "2026-12-13 14:13"
   },
   {
+    "keyword": "하남2지구미용실",
+    "place_name": "리안헤어 하남2지구점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:36"
+  },
+  {
     "keyword": "광주광산구미용실",
     "place_name": "리안헤어 수완점",
     "rank": 98,
@@ -217918,6 +219938,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:15"
+  },
+  {
+    "keyword": "광주광산구미용실",
+    "place_name": "리안헤어 수완점",
+    "rank": 197,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:38"
   },
   {
     "keyword": "수완지구미용실",
@@ -218950,6 +220980,16 @@
     "datetime": "2026-12-13 14:15"
   },
   {
+    "keyword": "수완지구미용실",
+    "place_name": "리안헤어 수완점",
+    "rank": 63,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:38"
+  },
+  {
     "keyword": "신가동미용실",
     "place_name": "리안헤어 수완점",
     "rank": 41,
@@ -219958,6 +221998,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:15"
+  },
+  {
+    "keyword": "신가동미용실",
+    "place_name": "리안헤어 수완점",
+    "rank": 52,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:38"
   },
   {
     "keyword": "강서구미용실",
@@ -221050,6 +223100,16 @@
     "datetime": "2026-12-13 14:17"
   },
   {
+    "keyword": "강서구미용실",
+    "place_name": "리안헤어 마곡역점",
+    "rank": 190,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:40"
+  },
+  {
     "keyword": "마곡동미용실",
     "place_name": "리안헤어 마곡역점",
     "rank": 61,
@@ -222138,6 +224198,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:17"
+  },
+  {
+    "keyword": "마곡동미용실",
+    "place_name": "리안헤어 마곡역점",
+    "rank": 107,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:40"
   },
   {
     "keyword": "마곡역미용실",
@@ -223230,6 +225300,16 @@
     "datetime": "2026-12-13 14:18"
   },
   {
+    "keyword": "마곡역미용실",
+    "place_name": "리안헤어 마곡역점",
+    "rank": 58,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:41"
+  },
+  {
     "keyword": "검단미용실",
     "place_name": "리안헤어 검단신도시 원당점",
     "rank": 27,
@@ -224318,6 +226398,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:19"
+  },
+  {
+    "keyword": "검단미용실",
+    "place_name": "리안헤어 검단신도시 원당점",
+    "rank": 56,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:42"
   },
   {
     "keyword": "검단신도시미용실",
@@ -225410,6 +227500,16 @@
     "datetime": "2026-12-13 14:19"
   },
   {
+    "keyword": "검단신도시미용실",
+    "place_name": "리안헤어 검단신도시 원당점",
+    "rank": 56,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:42"
+  },
+  {
     "keyword": "원당동미용실",
     "place_name": "리안헤어 검단신도시 원당점",
     "rank": 24,
@@ -226498,6 +228598,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:19"
+  },
+  {
+    "keyword": "원당동미용실",
+    "place_name": "리안헤어 검단신도시 원당점",
+    "rank": 51,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:43"
   },
   {
     "keyword": "검단미용실",
@@ -227590,6 +229700,16 @@
     "datetime": "2026-12-13 14:21"
   },
   {
+    "keyword": "검단미용실",
+    "place_name": "리안헤어 검단신도시법조타운점",
+    "rank": 43,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:44"
+  },
+  {
     "keyword": "검단신도시미용실",
     "place_name": "리안헤어 검단신도시법조타운점",
     "rank": 69,
@@ -228678,6 +230798,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:21"
+  },
+  {
+    "keyword": "검단신도시미용실",
+    "place_name": "리안헤어 검단신도시법조타운점",
+    "rank": 43,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:44"
   },
   {
     "keyword": "당하동미용실",
@@ -229770,6 +231900,16 @@
     "datetime": "2026-12-13 14:21"
   },
   {
+    "keyword": "당하동미용실",
+    "place_name": "리안헤어 검단신도시법조타운점",
+    "rank": 42,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:44"
+  },
+  {
     "keyword": "영등포미용실",
     "place_name": "VOG Hair 보라매역점",
     "rank": 94,
@@ -230858,6 +232998,16 @@
     "note": "5페이지·330건 검색 · 미발견",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:23"
+  },
+  {
+    "keyword": "영등포미용실",
+    "place_name": "VOG Hair 보라매역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·330건 검색 · 미발견",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:47"
   },
   {
     "keyword": "신길동미용실",
@@ -231950,6 +234100,16 @@
     "datetime": "2026-12-13 14:25"
   },
   {
+    "keyword": "신길동미용실",
+    "place_name": "VOG Hair 보라매역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·305건 검색 · 미발견",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:48"
+  },
+  {
     "keyword": "보라매역미용실",
     "place_name": "VOG Hair 보라매역점",
     "rank": 8,
@@ -233040,6 +235200,16 @@
     "datetime": "2026-12-13 14:26"
   },
   {
+    "keyword": "보라매역미용실",
+    "place_name": "VOG Hair 보라매역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·320건 검색 · 미발견",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:49"
+  },
+  {
     "keyword": "대방동미용실",
     "place_name": "보그헤어 보라매역사거리점",
     "rank": 4,
@@ -234128,6 +236298,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:27"
+  },
+  {
+    "keyword": "대방동미용실",
+    "place_name": "보그헤어 보라매역사거리점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:50"
   },
   {
     "keyword": "보라매미용실",
@@ -235230,6 +237410,16 @@
     "datetime": "2026-12-13 14:27"
   },
   {
+    "keyword": "보라매미용실",
+    "place_name": "보그헤어 보라매역사거리점",
+    "rank": 6,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:50"
+  },
+  {
     "keyword": "보라매역미용실",
     "place_name": "보그헤어 보라매역사거리점",
     "rank": 6,
@@ -236330,6 +238520,16 @@
     "datetime": "2026-12-13 14:27"
   },
   {
+    "keyword": "보라매역미용실",
+    "place_name": "보그헤어 보라매역사거리점",
+    "rank": 6,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:50"
+  },
+  {
     "keyword": "대방동미용실",
     "place_name": "리안헤어 신대방삼거리역점",
     "rank": 1,
@@ -237418,6 +239618,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:28"
+  },
+  {
+    "keyword": "대방동미용실",
+    "place_name": "리안헤어 신대방삼거리역점",
+    "rank": 16,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:51"
   },
   {
     "keyword": "신대방삼거리미용실",
@@ -238510,6 +240720,16 @@
     "datetime": "2026-12-13 14:28"
   },
   {
+    "keyword": "신대방삼거리미용실",
+    "place_name": "리안헤어 신대방삼거리역점",
+    "rank": 17,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:51"
+  },
+  {
     "keyword": "신대방삼거리역미용실",
     "place_name": "리안헤어 신대방삼거리역점",
     "rank": 1,
@@ -239598,6 +241818,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:28"
+  },
+  {
+    "keyword": "신대방삼거리역미용실",
+    "place_name": "리안헤어 신대방삼거리역점",
+    "rank": 20,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:52"
   },
   {
     "keyword": "상도동미용실",
@@ -240770,6 +243000,16 @@
     "datetime": "2026-12-13 12:59"
   },
   {
+    "keyword": "상도동미용실",
+    "place_name": "리안헤어 성대시장점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:06"
+  },
+  {
     "keyword": "성대시장미용실",
     "place_name": "리안헤어 성대시장점",
     "rank": 5,
@@ -241940,6 +244180,16 @@
     "datetime": "2026-12-13 12:59"
   },
   {
+    "keyword": "성대시장미용실",
+    "place_name": "리안헤어 성대시장점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:06"
+  },
+  {
     "keyword": "경기광주미용실",
     "place_name": "리안헤어 삼동역점",
     "rank": 11,
@@ -243028,6 +245278,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:29"
+  },
+  {
+    "keyword": "경기광주미용실",
+    "place_name": "리안헤어 삼동역점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:52"
   },
   {
     "keyword": "광주삼동미용실",
@@ -244120,6 +246380,16 @@
     "datetime": "2026-12-13 14:29"
   },
   {
+    "keyword": "광주삼동미용실",
+    "place_name": "리안헤어 삼동역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:53"
+  },
+  {
     "keyword": "삼동역미용실",
     "place_name": "리안헤어 삼동역점",
     "rank": 1,
@@ -245208,6 +247478,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:29"
+  },
+  {
+    "keyword": "삼동역미용실",
+    "place_name": "리안헤어 삼동역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:53"
   },
   {
     "keyword": "경기광주미용실",
@@ -246330,6 +248610,16 @@
     "datetime": "2026-12-13 14:30"
   },
   {
+    "keyword": "경기광주미용실",
+    "place_name": "리안헤어 광주태전동점",
+    "rank": 38,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:54"
+  },
+  {
     "keyword": "광주태전동미용실",
     "place_name": "리안헤어 광주태전동점",
     "rank": 4,
@@ -247408,6 +249698,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:31"
+  },
+  {
+    "keyword": "광주태전동미용실",
+    "place_name": "리안헤어 광주태전동점",
+    "rank": 15,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:54"
   },
   {
     "keyword": "태전동미용실",
@@ -248490,6 +250790,16 @@
     "datetime": "2026-12-13 14:31"
   },
   {
+    "keyword": "태전동미용실",
+    "place_name": "리안헤어 광주태전동점",
+    "rank": 9,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:54"
+  },
+  {
     "keyword": "김포미용실",
     "place_name": "리안헤어 김포걸포점",
     "rank": 98,
@@ -249568,6 +251878,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:32"
+  },
+  {
+    "keyword": "김포미용실",
+    "place_name": "리안헤어 김포걸포점",
+    "rank": 103,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:55"
   },
   {
     "keyword": "걸포동미용실",
@@ -250650,6 +252970,16 @@
     "datetime": "2026-12-13 14:32"
   },
   {
+    "keyword": "걸포동미용실",
+    "place_name": "리안헤어 김포걸포점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:55"
+  },
+  {
     "keyword": "걸포북변역미용실",
     "place_name": "리안헤어 김포걸포점",
     "rank": 6,
@@ -251730,6 +254060,16 @@
     "datetime": "2026-12-13 14:32"
   },
   {
+    "keyword": "걸포북변역미용실",
+    "place_name": "리안헤어 김포걸포점",
+    "rank": 7,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:55"
+  },
+  {
     "keyword": "상도동미용실",
     "place_name": "리안헤어 상도역점",
     "rank": 3,
@@ -252808,6 +255148,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:33"
+  },
+  {
+    "keyword": "상도동미용실",
+    "place_name": "리안헤어 상도역점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:56"
   },
   {
     "keyword": "상도미용실",
@@ -253930,6 +256280,16 @@
     "datetime": "2026-12-13 14:33"
   },
   {
+    "keyword": "상도미용실",
+    "place_name": "리안헤어 상도역점",
+    "rank": 26,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:57"
+  },
+  {
     "keyword": "상도역미용실",
     "place_name": "리안헤어 상도역점",
     "rank": 1,
@@ -255020,6 +257380,16 @@
     "datetime": "2026-12-13 14:33"
   },
   {
+    "keyword": "상도역미용실",
+    "place_name": "리안헤어 상도역점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:57"
+  },
+  {
     "keyword": "노원미용실",
     "place_name": "리안헤어 하계점",
     "rank": 177,
@@ -256048,6 +258418,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:35"
+  },
+  {
+    "keyword": "노원미용실",
+    "place_name": "리안헤어 하계점",
+    "rank": 89,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:58"
   },
   {
     "keyword": "하계미용실",
@@ -257130,6 +259510,16 @@
     "datetime": "2026-12-13 14:35"
   },
   {
+    "keyword": "하계미용실",
+    "place_name": "리안헤어 하계점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:58"
+  },
+  {
     "keyword": "하계동미용실",
     "place_name": "리안헤어 하계점",
     "rank": 8,
@@ -258208,6 +260598,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:35"
+  },
+  {
+    "keyword": "하계동미용실",
+    "place_name": "리안헤어 하계점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:58"
   },
   {
     "keyword": "은평구미용실",
@@ -259290,6 +261690,16 @@
     "datetime": "2026-12-13 14:36"
   },
   {
+    "keyword": "은평구미용실",
+    "place_name": "리안헤어 녹번역점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:59"
+  },
+  {
     "keyword": "녹번동미용실",
     "place_name": "리안헤어 녹번역점",
     "rank": 3,
@@ -260368,6 +262778,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:36"
+  },
+  {
+    "keyword": "녹번동미용실",
+    "place_name": "리안헤어 녹번역점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:59"
   },
   {
     "keyword": "녹번역미용실",
@@ -261450,6 +263870,16 @@
     "datetime": "2026-12-13 14:36"
   },
   {
+    "keyword": "녹번역미용실",
+    "place_name": "리안헤어 녹번역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:59"
+  },
+  {
     "keyword": "염창미용실",
     "place_name": "리안헤어 염창역점",
     "rank": 2,
@@ -262528,6 +264958,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:37"
+  },
+  {
+    "keyword": "염창미용실",
+    "place_name": "리안헤어 염창역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:00"
   },
   {
     "keyword": "염창동미용실",
@@ -263610,6 +266050,16 @@
     "datetime": "2026-12-13 14:37"
   },
   {
+    "keyword": "염창동미용실",
+    "place_name": "리안헤어 염창역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:00"
+  },
+  {
     "keyword": "염창역미용실",
     "place_name": "리안헤어 염창역점",
     "rank": 3,
@@ -264690,6 +267140,16 @@
     "datetime": "2026-12-13 14:37"
   },
   {
+    "keyword": "염창역미용실",
+    "place_name": "리안헤어 염창역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:00"
+  },
+  {
     "keyword": "금천구미용실",
     "place_name": "리안헤어 금천점",
     "rank": 103,
@@ -265678,6 +268138,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:39"
+  },
+  {
+    "keyword": "금천구미용실",
+    "place_name": "리안헤어 금천점",
+    "rank": 89,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:02"
   },
   {
     "keyword": "독산동미용실",
@@ -266760,6 +269230,16 @@
     "datetime": "2026-12-13 14:39"
   },
   {
+    "keyword": "독산동미용실",
+    "place_name": "리안헤어 금천점",
+    "rank": 45,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:02"
+  },
+  {
     "keyword": "독산미용실",
     "place_name": "리안헤어 금천점",
     "rank": 50,
@@ -267838,6 +270318,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:39"
+  },
+  {
+    "keyword": "독산미용실",
+    "place_name": "리안헤어 금천점",
+    "rank": 45,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:02"
   },
   {
     "keyword": "춘천미용실",
@@ -268920,6 +271410,16 @@
     "datetime": "2026-12-13 14:40"
   },
   {
+    "keyword": "춘천미용실",
+    "place_name": "리안헤어 퇴계점",
+    "rank": 47,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:04"
+  },
+  {
     "keyword": "춘천퇴계동미용실",
     "place_name": "리안헤어 퇴계점",
     "rank": 3,
@@ -269998,6 +272498,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:40"
+  },
+  {
+    "keyword": "춘천퇴계동미용실",
+    "place_name": "리안헤어 퇴계점",
+    "rank": 9,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:04"
   },
   {
     "keyword": "퇴계동미용실",
@@ -271080,6 +273590,16 @@
     "datetime": "2026-12-13 14:40"
   },
   {
+    "keyword": "퇴계동미용실",
+    "place_name": "리안헤어 퇴계점",
+    "rank": 9,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:04"
+  },
+  {
     "keyword": "김포미용실",
     "place_name": "리안헤어 김포장기점",
     "rank": 47,
@@ -272158,6 +274678,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:42"
+  },
+  {
+    "keyword": "김포미용실",
+    "place_name": "리안헤어 김포장기점",
+    "rank": 100,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:05"
   },
   {
     "keyword": "김포장기동미용실",
@@ -273240,6 +275770,16 @@
     "datetime": "2026-12-13 14:42"
   },
   {
+    "keyword": "김포장기동미용실",
+    "place_name": "리안헤어 김포장기점",
+    "rank": 19,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:05"
+  },
+  {
     "keyword": "장기동미용실",
     "place_name": "리안헤어 김포장기점",
     "rank": 10,
@@ -274318,6 +276858,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:42"
+  },
+  {
+    "keyword": "장기동미용실",
+    "place_name": "리안헤어 김포장기점",
+    "rank": 24,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:05"
   },
   {
     "keyword": "전농미용실",
@@ -275400,6 +277950,16 @@
     "datetime": "2026-12-13 14:43"
   },
   {
+    "keyword": "전농미용실",
+    "place_name": "리안헤어 전농사거리점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:06"
+  },
+  {
     "keyword": "전농동미용실",
     "place_name": "리안헤어 전농사거리점",
     "rank": 7,
@@ -276478,6 +279038,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:43"
+  },
+  {
+    "keyword": "전농동미용실",
+    "place_name": "리안헤어 전농사거리점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:06"
   },
   {
     "keyword": "전농사거리미용실",
@@ -277560,6 +280130,16 @@
     "datetime": "2026-12-13 14:43"
   },
   {
+    "keyword": "전농사거리미용실",
+    "place_name": "리안헤어 전농사거리점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:07"
+  },
+  {
     "keyword": "포항미용실",
     "place_name": "리안헤어 오천세계점",
     "rank": 180,
@@ -278638,6 +281218,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:46"
+  },
+  {
+    "keyword": "포항미용실",
+    "place_name": "리안헤어 오천세계점",
+    "rank": 184,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:08"
   },
   {
     "keyword": "오천미용실",
@@ -279720,6 +282310,16 @@
     "datetime": "2026-12-13 14:46"
   },
   {
+    "keyword": "오천미용실",
+    "place_name": "리안헤어 오천세계점",
+    "rank": 23,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:08"
+  },
+  {
     "keyword": "문덕미용실",
     "place_name": "리안헤어 오천세계점",
     "rank": 17,
@@ -280798,6 +283398,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:46"
+  },
+  {
+    "keyword": "문덕미용실",
+    "place_name": "리안헤어 오천세계점",
+    "rank": 17,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:08"
   },
   {
     "keyword": "별내신도시미용실",
@@ -281880,6 +284490,16 @@
     "datetime": "2026-12-13 14:47"
   },
   {
+    "keyword": "별내신도시미용실",
+    "place_name": "리안헤어 별내로데오2호점",
+    "rank": 26,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:09"
+  },
+  {
     "keyword": "별내미용실",
     "place_name": "리안헤어 별내로데오2호점",
     "rank": 5,
@@ -282960,6 +285580,16 @@
     "datetime": "2026-12-13 14:47"
   },
   {
+    "keyword": "별내미용실",
+    "place_name": "리안헤어 별내로데오2호점",
+    "rank": 26,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:10"
+  },
+  {
     "keyword": "별내동미용실",
     "place_name": "리안헤어 별내로데오2호점",
     "rank": 5,
@@ -284038,6 +286668,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:47"
+  },
+  {
+    "keyword": "별내동미용실",
+    "place_name": "리안헤어 별내로데오2호점",
+    "rank": 26,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:10"
   },
   {
     "keyword": "강일미용실",
@@ -285240,6 +287880,16 @@
     "datetime": "2026-12-13 12:43"
   },
   {
+    "keyword": "강일미용실",
+    "place_name": "리안헤어 강일2지구점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:47"
+  },
+  {
     "keyword": "강일동미용실",
     "place_name": "리안헤어 강일2지구점",
     "rank": 2,
@@ -286430,6 +289080,16 @@
     "datetime": "2026-12-13 12:43"
   },
   {
+    "keyword": "강일동미용실",
+    "place_name": "리안헤어 강일2지구점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:47"
+  },
+  {
     "keyword": "경기광주미용실",
     "place_name": "리안헤어 경안동점",
     "rank": 9,
@@ -287508,6 +290168,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:48"
+  },
+  {
+    "keyword": "경기광주미용실",
+    "place_name": "리안헤어 경안동점",
+    "rank": 64,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:11"
   },
   {
     "keyword": "광주경안동미용실",
@@ -288590,6 +291260,16 @@
     "datetime": "2026-12-13 14:48"
   },
   {
+    "keyword": "광주경안동미용실",
+    "place_name": "리안헤어 경안동점",
+    "rank": 29,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:11"
+  },
+  {
     "keyword": "경안동미용실",
     "place_name": "리안헤어 경안동점",
     "rank": 7,
@@ -289638,6 +292318,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:49"
+  },
+  {
+    "keyword": "경안동미용실",
+    "place_name": "리안헤어 경안동점",
+    "rank": 29,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:11"
   },
   {
     "keyword": "영도미용실",
@@ -290790,6 +293480,16 @@
     "datetime": "2026-12-13 13:23"
   },
   {
+    "keyword": "영도미용실",
+    "place_name": "어썸헤어바이명작",
+    "rank": 9,
+    "rank_with_ads": 2,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:44"
+  },
+  {
     "keyword": "신선동미용실",
     "place_name": "어썸헤어바이명작",
     "rank": 1,
@@ -291938,6 +294638,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:23"
+  },
+  {
+    "keyword": "신선동미용실",
+    "place_name": "어썸헤어바이명작",
+    "rank": 1,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:44"
   },
   {
     "keyword": "서면미용실",
@@ -293090,6 +295800,16 @@
     "datetime": "2026-12-13 13:21"
   },
   {
+    "keyword": "서면미용실",
+    "place_name": "어썸헤어 서면점",
+    "rank": 66,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:43"
+  },
+  {
     "keyword": "부전동미용실",
     "place_name": "어썸헤어 서면점",
     "rank": 40,
@@ -294240,6 +296960,16 @@
     "datetime": "2026-12-13 13:22"
   },
   {
+    "keyword": "부전동미용실",
+    "place_name": "어썸헤어 서면점",
+    "rank": 52,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:43"
+  },
+  {
     "keyword": "청주미용실",
     "place_name": "리안헤어 청주산남점",
     "rank": 95,
@@ -295318,6 +298048,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:50"
+  },
+  {
+    "keyword": "청주미용실",
+    "place_name": "리안헤어 청주산남점",
+    "rank": 40,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:13"
   },
   {
     "keyword": "청주산남동미용실",
@@ -296400,6 +299140,16 @@
     "datetime": "2026-12-13 14:50"
   },
   {
+    "keyword": "청주산남동미용실",
+    "place_name": "리안헤어 청주산남점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:13"
+  },
+  {
     "keyword": "산남동미용실",
     "place_name": "리안헤어 청주산남점",
     "rank": 1,
@@ -297478,6 +300228,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:50"
+  },
+  {
+    "keyword": "산남동미용실",
+    "place_name": "리안헤어 청주산남점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:13"
   },
   {
     "keyword": "마장동미용실",
@@ -298560,6 +301320,16 @@
     "datetime": "2026-12-13 14:51"
   },
   {
+    "keyword": "마장동미용실",
+    "place_name": "리안헤어 마장역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:14"
+  },
+  {
     "keyword": "마장미용실",
     "place_name": "리안헤어 마장역점",
     "rank": 1,
@@ -299638,6 +302408,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:51"
+  },
+  {
+    "keyword": "마장미용실",
+    "place_name": "리안헤어 마장역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:14"
   },
   {
     "keyword": "마장역미용실",
@@ -300720,6 +303500,16 @@
     "datetime": "2026-12-13 14:51"
   },
   {
+    "keyword": "마장역미용실",
+    "place_name": "리안헤어 마장역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:14"
+  },
+  {
     "keyword": "파주미용실",
     "place_name": "리안헤어 운정초롱꽃마을점",
     "rank": 12,
@@ -301788,6 +304578,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:52"
+  },
+  {
+    "keyword": "파주미용실",
+    "place_name": "리안헤어 운정초롱꽃마을점",
+    "rank": 25,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:15"
   },
   {
     "keyword": "운정미용실",
@@ -302860,6 +305660,16 @@
     "datetime": "2026-12-13 14:52"
   },
   {
+    "keyword": "운정미용실",
+    "place_name": "리안헤어 운정초롱꽃마을점",
+    "rank": 24,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:15"
+  },
+  {
     "keyword": "동패동미용실",
     "place_name": "리안헤어 운정초롱꽃마을점",
     "rank": 2,
@@ -303928,6 +306738,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:52"
+  },
+  {
+    "keyword": "동패동미용실",
+    "place_name": "리안헤어 운정초롱꽃마을점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:15"
   },
   {
     "keyword": "파주미용실",
@@ -305010,6 +307830,16 @@
     "datetime": "2026-12-13 14:54"
   },
   {
+    "keyword": "파주미용실",
+    "place_name": "리안헤어 다율동점",
+    "rank": 38,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:16"
+  },
+  {
     "keyword": "운정미용실",
     "place_name": "리안헤어 다율동점",
     "rank": 59,
@@ -306078,6 +308908,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:54"
+  },
+  {
+    "keyword": "운정미용실",
+    "place_name": "리안헤어 다율동점",
+    "rank": 36,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:16"
   },
   {
     "keyword": "다율동미용실",
@@ -307160,6 +310000,16 @@
     "datetime": "2026-12-13 14:54"
   },
   {
+    "keyword": "다율동미용실",
+    "place_name": "리안헤어 다율동점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:16"
+  },
+  {
     "keyword": "이문동미용실",
     "place_name": "리안헤어 외대역점",
     "rank": 29,
@@ -308230,6 +311080,16 @@
     "datetime": "2026-12-13 14:55"
   },
   {
+    "keyword": "이문동미용실",
+    "place_name": "리안헤어 외대역점",
+    "rank": 35,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:17"
+  },
+  {
     "keyword": "외대미용실",
     "place_name": "리안헤어 외대역점",
     "rank": 52,
@@ -309208,6 +312068,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:56"
+  },
+  {
+    "keyword": "외대미용실",
+    "place_name": "리안헤어 외대역점",
+    "rank": 54,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:18"
   },
   {
     "keyword": "외대앞역미용실",
@@ -310278,6 +313148,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:56"
+  },
+  {
+    "keyword": "외대앞역미용실",
+    "place_name": "리안헤어 외대역점",
+    "rank": 38,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:18"
   },
   {
     "keyword": "울산성남동미용실",
@@ -311450,6 +314330,16 @@
     "datetime": "2026-12-13 13:04"
   },
   {
+    "keyword": "울산성남동미용실",
+    "place_name": "리안헤어 울산성남점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:13"
+  },
+  {
     "keyword": "성남동미용실",
     "place_name": "리안헤어 울산성남점",
     "rank": 13,
@@ -312620,6 +315510,16 @@
     "datetime": "2026-12-13 13:05"
   },
   {
+    "keyword": "성남동미용실",
+    "place_name": "리안헤어 울산성남점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:13"
+  },
+  {
     "keyword": "구로구미용실",
     "place_name": "리안헤어 항동점",
     "rank": 125,
@@ -313688,6 +316588,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:57"
+  },
+  {
+    "keyword": "구로구미용실",
+    "place_name": "리안헤어 항동점",
+    "rank": 80,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:19"
   },
   {
     "keyword": "구로항동미용실",
@@ -314760,6 +317670,16 @@
     "datetime": "2026-12-13 14:57"
   },
   {
+    "keyword": "구로항동미용실",
+    "place_name": "리안헤어 항동점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:19"
+  },
+  {
     "keyword": "항동미용실",
     "place_name": "리안헤어 항동점",
     "rank": 3,
@@ -315828,6 +318748,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:57"
+  },
+  {
+    "keyword": "항동미용실",
+    "place_name": "리안헤어 항동점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:20"
   },
   {
     "keyword": "효자동미용실",
@@ -317020,6 +319950,16 @@
     "datetime": "2026-12-13 12:01"
   },
   {
+    "keyword": "효자동미용실",
+    "place_name": "리안헤어 전주효자점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:02"
+  },
+  {
     "keyword": "노원미용실",
     "place_name": "리안헤어 크레파스 마들역점",
     "rank": 39,
@@ -318078,6 +321018,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:58"
+  },
+  {
+    "keyword": "노원미용실",
+    "place_name": "리안헤어 크레파스 마들역점",
+    "rank": 38,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:21"
   },
   {
     "keyword": "상계동미용실",
@@ -319140,6 +322090,16 @@
     "datetime": "2026-12-13 14:58"
   },
   {
+    "keyword": "상계동미용실",
+    "place_name": "리안헤어 크레파스 마들역점",
+    "rank": 29,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:21"
+  },
+  {
     "keyword": "마들역미용실",
     "place_name": "리안헤어 크레파스 마들역점",
     "rank": 1,
@@ -320198,6 +323158,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:58"
+  },
+  {
+    "keyword": "마들역미용실",
+    "place_name": "리안헤어 크레파스 마들역점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:21"
   },
   {
     "keyword": "부산반여동미용실",
@@ -321260,6 +324230,16 @@
     "datetime": "2026-12-13 14:59"
   },
   {
+    "keyword": "부산반여동미용실",
+    "place_name": "리안헤어 반여점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:22"
+  },
+  {
     "keyword": "반여미용실",
     "place_name": "리안헤어 반여점",
     "rank": 3,
@@ -322318,6 +325298,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:59"
+  },
+  {
+    "keyword": "반여미용실",
+    "place_name": "리안헤어 반여점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:22"
   },
   {
     "keyword": "반여동미용실",
@@ -323380,6 +326370,16 @@
     "datetime": "2026-12-13 14:59"
   },
   {
+    "keyword": "반여동미용실",
+    "place_name": "리안헤어 반여점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:22"
+  },
+  {
     "keyword": "파주미용실",
     "place_name": "리안헤어 운정별하람마을점",
     "rank": 76,
@@ -324438,6 +327438,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:01"
+  },
+  {
+    "keyword": "파주미용실",
+    "place_name": "리안헤어 운정별하람마을점",
+    "rank": 104,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:23"
   },
   {
     "keyword": "운정미용실",
@@ -325500,6 +328510,16 @@
     "datetime": "2026-12-13 15:01"
   },
   {
+    "keyword": "운정미용실",
+    "place_name": "리안헤어 운정별하람마을점",
+    "rank": 89,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:24"
+  },
+  {
     "keyword": "별하람마을미용실",
     "place_name": "리안헤어 운정별하람마을점",
     "rank": 2,
@@ -326558,6 +329578,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:01"
+  },
+  {
+    "keyword": "별하람마을미용실",
+    "place_name": "리안헤어 운정별하람마을점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:24"
   },
   {
     "keyword": "월계동미용실",
@@ -327620,6 +330650,16 @@
     "datetime": "2026-12-13 15:02"
   },
   {
+    "keyword": "월계동미용실",
+    "place_name": "리안헤어 석계역점",
+    "rank": 9,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:25"
+  },
+  {
     "keyword": "석계미용실",
     "place_name": "리안헤어 석계역점",
     "rank": 3,
@@ -328678,6 +331718,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:02"
+  },
+  {
+    "keyword": "석계미용실",
+    "place_name": "리안헤어 석계역점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:25"
   },
   {
     "keyword": "석계역미용실",
@@ -329740,6 +332790,16 @@
     "datetime": "2026-12-13 15:03"
   },
   {
+    "keyword": "석계역미용실",
+    "place_name": "리안헤어 석계역점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:25"
+  },
+  {
     "keyword": "부산남구미용실",
     "place_name": "리안헤어 경성대점",
     "rank": 16,
@@ -330798,6 +333858,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:03"
+  },
+  {
+    "keyword": "부산남구미용실",
+    "place_name": "리안헤어 경성대점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:26"
   },
   {
     "keyword": "대연동미용실",
@@ -331860,6 +334930,16 @@
     "datetime": "2026-12-13 15:04"
   },
   {
+    "keyword": "대연동미용실",
+    "place_name": "리안헤어 경성대점",
+    "rank": 11,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:26"
+  },
+  {
     "keyword": "경성대미용실",
     "place_name": "리안헤어 경성대점",
     "rank": 14,
@@ -332848,6 +335928,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:04"
+  },
+  {
+    "keyword": "경성대미용실",
+    "place_name": "리안헤어 경성대점",
+    "rank": 11,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:26"
   },
   {
     "keyword": "남양주청학리미용실",
@@ -333910,6 +337000,16 @@
     "datetime": "2026-12-13 15:04"
   },
   {
+    "keyword": "남양주청학리미용실",
+    "place_name": "리안헤어 별내청학리2호점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:27"
+  },
+  {
     "keyword": "별내청학리미용실",
     "place_name": "리안헤어 별내청학리2호점",
     "rank": 1,
@@ -334970,6 +338070,16 @@
     "datetime": "2026-12-13 15:05"
   },
   {
+    "keyword": "별내청학리미용실",
+    "place_name": "리안헤어 별내청학리2호점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:27"
+  },
+  {
     "keyword": "청학리미용실",
     "place_name": "리안헤어 별내청학리2호점",
     "rank": 1,
@@ -336028,6 +339138,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:05"
+  },
+  {
+    "keyword": "청학리미용실",
+    "place_name": "리안헤어 별내청학리2호점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:27"
   },
   {
     "keyword": "하남미용실",
@@ -337278,6 +340398,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:05"
+  },
+  {
+    "keyword": "하남미용실",
+    "place_name": "리안헤어 감일중앙로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:07"
   },
   {
     "keyword": "감일미용실",
@@ -338540,6 +341670,16 @@
     "datetime": "2026-12-13 12:05"
   },
   {
+    "keyword": "감일미용실",
+    "place_name": "리안헤어 감일중앙로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:07"
+  },
+  {
     "keyword": "감일동미용실",
     "place_name": "리안헤어 감일중앙로점",
     "rank": 76,
@@ -339720,6 +342860,16 @@
     "datetime": "2026-12-13 12:05"
   },
   {
+    "keyword": "감일동미용실",
+    "place_name": "리안헤어 감일중앙로점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 12:07"
+  },
+  {
     "keyword": "노량진역미용실",
     "place_name": "리안헤어 노량진점",
     "rank": 2,
@@ -340758,6 +343908,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:06"
+  },
+  {
+    "keyword": "노량진역미용실",
+    "place_name": "리안헤어 노량진점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:28"
   },
   {
     "keyword": "동대문구미용실",
@@ -341960,6 +345120,16 @@
     "datetime": "2026-12-13 12:36"
   },
   {
+    "keyword": "동대문구미용실",
+    "place_name": "리안헤어 장안점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:38"
+  },
+  {
     "keyword": "장안동미용실",
     "place_name": "리안헤어 장안점",
     "rank": 1,
@@ -343160,6 +346330,16 @@
     "datetime": "2026-12-13 12:36"
   },
   {
+    "keyword": "장안동미용실",
+    "place_name": "리안헤어 장안점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:38"
+  },
+  {
     "keyword": "미추홀구미용실",
     "place_name": "리안헤어 인하대역점",
     "rank": 23,
@@ -344318,6 +347498,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:09"
+  },
+  {
+    "keyword": "미추홀구미용실",
+    "place_name": "리안헤어 인하대역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:27"
   },
   {
     "keyword": "용현동미용실",
@@ -345480,6 +348670,16 @@
     "datetime": "2026-12-13 13:09"
   },
   {
+    "keyword": "용현동미용실",
+    "place_name": "리안헤어 인하대역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:27"
+  },
+  {
     "keyword": "성북구미용실",
     "place_name": "리안헤어 정릉시장점",
     "rank": 29,
@@ -346538,6 +349738,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:07"
+  },
+  {
+    "keyword": "성북구미용실",
+    "place_name": "리안헤어 정릉시장점",
+    "rank": 24,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:30"
   },
   {
     "keyword": "정릉동미용실",
@@ -347600,6 +350810,16 @@
     "datetime": "2026-12-13 15:07"
   },
   {
+    "keyword": "정릉동미용실",
+    "place_name": "리안헤어 정릉시장점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:30"
+  },
+  {
     "keyword": "정릉시장미용실",
     "place_name": "리안헤어 정릉시장점",
     "rank": 1,
@@ -348658,6 +351878,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:07"
+  },
+  {
+    "keyword": "정릉시장미용실",
+    "place_name": "리안헤어 정릉시장점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:30"
   },
   {
     "keyword": "성북구미용실",
@@ -349720,6 +352950,16 @@
     "datetime": "2026-12-13 15:09"
   },
   {
+    "keyword": "성북구미용실",
+    "place_name": "리안헤어 한성대역점",
+    "rank": 174,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:31"
+  },
+  {
     "keyword": "한성대미용실",
     "place_name": "리안헤어 한성대역점",
     "rank": 4,
@@ -350780,6 +354020,16 @@
     "datetime": "2026-12-13 15:09"
   },
   {
+    "keyword": "한성대미용실",
+    "place_name": "리안헤어 한성대역점",
+    "rank": 22,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:32"
+  },
+  {
     "keyword": "한성대역미용실",
     "place_name": "리안헤어 한성대역점",
     "rank": 3,
@@ -351838,6 +355088,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:09"
+  },
+  {
+    "keyword": "한성대역미용실",
+    "place_name": "리안헤어 한성대역점",
+    "rank": 11,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:32"
   },
   {
     "keyword": "동작구미용실",
@@ -352940,6 +356200,16 @@
     "datetime": "2026-12-13 15:06"
   },
   {
+    "keyword": "동작구미용실",
+    "place_name": "리안헤어 노량진점",
+    "rank": 18,
+    "rank_with_ads": 35,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:28"
+  },
+  {
     "keyword": "노량진미용실",
     "place_name": "리안헤어 노량진점",
     "rank": 3,
@@ -353998,6 +357268,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:06"
+  },
+  {
+    "keyword": "노량진미용실",
+    "place_name": "리안헤어 노량진점",
+    "rank": 1,
+    "rank_with_ads": 2,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:29"
   },
   {
     "keyword": "개봉동미용실",
@@ -355060,6 +358340,16 @@
     "datetime": "2026-12-13 15:10"
   },
   {
+    "keyword": "개봉동미용실",
+    "place_name": "리안헤어 개봉푸르지오점",
+    "rank": 8,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:33"
+  },
+  {
     "keyword": "개봉역미용실",
     "place_name": "리안헤어 개봉푸르지오점",
     "rank": null,
@@ -356118,6 +359408,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:11"
+  },
+  {
+    "keyword": "개봉역미용실",
+    "place_name": "리안헤어 개봉푸르지오점",
+    "rank": 235,
+    "rank_with_ads": 2,
+    "page": 4,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:33"
   },
   {
     "keyword": "수성구미용실",
@@ -357188,6 +360488,16 @@
     "note": "5페이지·330건 검색 · 미발견",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:18"
+  },
+  {
+    "keyword": "수성구미용실",
+    "place_name": "비욘드헤어",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·330건 검색 · 미발견",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:40"
   },
   {
     "keyword": "범어동미용실",
@@ -358290,6 +361600,16 @@
     "datetime": "2026-12-13 13:20"
   },
   {
+    "keyword": "범어동미용실",
+    "place_name": "비욘드헤어",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "5페이지·316건 검색 · 미발견",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:41"
+  },
+  {
     "keyword": "달서구미용실",
     "place_name": "헤어비방드 월성점",
     "rank": 32,
@@ -359348,6 +362668,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:12"
+  },
+  {
+    "keyword": "달서구미용실",
+    "place_name": "헤어비방드 월성점",
+    "rank": 97,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:35"
   },
   {
     "keyword": "신월성미용실",
@@ -360410,6 +363740,16 @@
     "datetime": "2026-12-13 15:12"
   },
   {
+    "keyword": "신월성미용실",
+    "place_name": "헤어비방드 월성점",
+    "rank": 16,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:35"
+  },
+  {
     "keyword": "월성동미용실",
     "place_name": "헤어비방드 월성점",
     "rank": 11,
@@ -361468,6 +364808,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:12"
+  },
+  {
+    "keyword": "월성동미용실",
+    "place_name": "헤어비방드 월성점",
+    "rank": 24,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:35"
   },
   {
     "keyword": "미추홀구미용실",
@@ -362638,6 +365988,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:03"
+  },
+  {
+    "keyword": "미추홀구미용실",
+    "place_name": "리안헤어 용현점",
+    "rank": 51,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:10"
   },
   {
     "keyword": "용현동미용실",
@@ -363880,6 +367240,16 @@
     "datetime": "2026-12-13 13:03"
   },
   {
+    "keyword": "용현동미용실",
+    "place_name": "리안헤어 용현점",
+    "rank": 24,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:10"
+  },
+  {
     "keyword": "동탄미용실",
     "place_name": "리안헤어 동탄2신도시영천점",
     "rank": 41,
@@ -365058,6 +368428,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:51"
+  },
+  {
+    "keyword": "동탄미용실",
+    "place_name": "리안헤어 동탄2신도시영천점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:57"
   },
   {
     "keyword": "동탄2미용실",
@@ -366240,6 +369620,16 @@
     "datetime": "2026-12-13 12:51"
   },
   {
+    "keyword": "동탄2미용실",
+    "place_name": "리안헤어 동탄2신도시영천점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:57"
+  },
+  {
     "keyword": "장유미용실",
     "place_name": "리안헤어 김해장유율하점",
     "rank": 30,
@@ -367298,6 +370688,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:13"
+  },
+  {
+    "keyword": "장유미용실",
+    "place_name": "리안헤어 김해장유율하점",
+    "rank": 17,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:36"
   },
   {
     "keyword": "김해율하미용실",
@@ -368360,6 +371760,16 @@
     "datetime": "2026-12-13 15:13"
   },
   {
+    "keyword": "김해율하미용실",
+    "place_name": "리안헤어 김해장유율하점",
+    "rank": 7,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:36"
+  },
+  {
     "keyword": "율하미용실",
     "place_name": "리안헤어 김해장유율하점",
     "rank": 17,
@@ -369418,6 +372828,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:13"
+  },
+  {
+    "keyword": "율하미용실",
+    "place_name": "리안헤어 김해장유율하점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:36"
   },
   {
     "keyword": "진주미용실",
@@ -370480,6 +373900,16 @@
     "datetime": "2026-12-13 15:14"
   },
   {
+    "keyword": "진주미용실",
+    "place_name": "리안헤어 평거점",
+    "rank": 16,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:37"
+  },
+  {
     "keyword": "진주평거미용실",
     "place_name": "리안헤어 평거점",
     "rank": 14,
@@ -371538,6 +374968,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:14"
+  },
+  {
+    "keyword": "진주평거미용실",
+    "place_name": "리안헤어 평거점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:37"
   },
   {
     "keyword": "평거동미용실",
@@ -372600,6 +376040,16 @@
     "datetime": "2026-12-13 15:15"
   },
   {
+    "keyword": "평거동미용실",
+    "place_name": "리안헤어 평거점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:37"
+  },
+  {
     "keyword": "진주미용실",
     "place_name": "리안헤어 진주역점",
     "rank": 80,
@@ -373598,6 +377048,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:16"
+  },
+  {
+    "keyword": "진주미용실",
+    "place_name": "리안헤어 진주역점",
+    "rank": 76,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:39"
   },
   {
     "keyword": "가좌동미용실",
@@ -374660,6 +378120,16 @@
     "datetime": "2026-12-13 15:16"
   },
   {
+    "keyword": "가좌동미용실",
+    "place_name": "리안헤어 진주역점",
+    "rank": 17,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:39"
+  },
+  {
     "keyword": "진주역미용실",
     "place_name": "리안헤어 진주역점",
     "rank": 16,
@@ -375718,6 +379188,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:16"
+  },
+  {
+    "keyword": "진주역미용실",
+    "place_name": "리안헤어 진주역점",
+    "rank": 6,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:39"
   },
   {
     "keyword": "동탄미용실",
@@ -376780,6 +380260,16 @@
     "datetime": "2026-12-13 15:18"
   },
   {
+    "keyword": "동탄미용실",
+    "place_name": "리안헤어 동탄장지점",
+    "rank": 190,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:41"
+  },
+  {
     "keyword": "동탄2미용실",
     "place_name": "리안헤어 동탄장지점",
     "rank": 101,
@@ -377840,6 +381330,16 @@
     "datetime": "2026-12-13 15:18"
   },
   {
+    "keyword": "동탄2미용실",
+    "place_name": "리안헤어 동탄장지점",
+    "rank": 137,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:41"
+  },
+  {
     "keyword": "동탄장지동미용실",
     "place_name": "리안헤어 동탄장지점",
     "rank": 2,
@@ -378838,6 +382338,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:18"
+  },
+  {
+    "keyword": "동탄장지동미용실",
+    "place_name": "리안헤어 동탄장지점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:41"
   },
   {
     "keyword": "홍성미용실",
@@ -379900,6 +383410,16 @@
     "datetime": "2026-12-13 15:19"
   },
   {
+    "keyword": "홍성미용실",
+    "place_name": "리안헤어 내포중앙점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:42"
+  },
+  {
     "keyword": "내포신도시미용실",
     "place_name": "리안헤어 내포중앙점",
     "rank": 3,
@@ -380960,6 +384480,16 @@
     "datetime": "2026-12-13 15:19"
   },
   {
+    "keyword": "내포신도시미용실",
+    "place_name": "리안헤어 내포중앙점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:42"
+  },
+  {
     "keyword": "내포미용실",
     "place_name": "리안헤어 내포중앙점",
     "rank": 3,
@@ -381948,6 +385478,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:19"
+  },
+  {
+    "keyword": "내포미용실",
+    "place_name": "리안헤어 내포중앙점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:42"
   },
   {
     "keyword": "내포미용실",
@@ -383078,6 +386618,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:37"
+  },
+  {
+    "keyword": "내포미용실",
+    "place_name": "리안헤어 충남도청점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:40"
   },
   {
     "keyword": "충남도청미용실",
@@ -384280,6 +387830,16 @@
     "datetime": "2026-12-13 12:37"
   },
   {
+    "keyword": "충남도청미용실",
+    "place_name": "리안헤어 충남도청점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:40"
+  },
+  {
     "keyword": "수원정자동미용실",
     "place_name": "리안헤어 수원정자시장점",
     "rank": 48,
@@ -385338,6 +388898,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:20"
+  },
+  {
+    "keyword": "수원정자동미용실",
+    "place_name": "리안헤어 수원정자시장점",
+    "rank": 28,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:43"
   },
   {
     "keyword": "수원정자시장미용실",
@@ -386400,6 +389970,16 @@
     "datetime": "2026-12-13 15:20"
   },
   {
+    "keyword": "수원정자시장미용실",
+    "place_name": "리안헤어 수원정자시장점",
+    "rank": 2,
+    "rank_with_ads": 1,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:43"
+  },
+  {
     "keyword": "정자시장미용실",
     "place_name": "리안헤어 수원정자시장점",
     "rank": 2,
@@ -387458,6 +391038,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:20"
+  },
+  {
+    "keyword": "정자시장미용실",
+    "place_name": "리안헤어 수원정자시장점",
+    "rank": 2,
+    "rank_with_ads": 3,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:43"
   },
   {
     "keyword": "광명소하미용실",
@@ -388520,6 +392110,16 @@
     "datetime": "2026-12-13 15:21"
   },
   {
+    "keyword": "광명소하미용실",
+    "place_name": "리안헤어 소하신촌점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:44"
+  },
+  {
     "keyword": "소하동미용실",
     "place_name": "리안헤어 소하신촌점",
     "rank": 3,
@@ -389580,6 +393180,16 @@
     "datetime": "2026-12-13 15:21"
   },
   {
+    "keyword": "소하동미용실",
+    "place_name": "리안헤어 소하신촌점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:44"
+  },
+  {
     "keyword": "소하1동미용실",
     "place_name": "리안헤어 소하신촌점",
     "rank": 3,
@@ -390638,6 +394248,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:22"
+  },
+  {
+    "keyword": "소하1동미용실",
+    "place_name": "리안헤어 소하신촌점",
+    "rank": 10,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:44"
   },
   {
     "keyword": "금천구미용실",
@@ -391840,6 +395460,16 @@
     "datetime": "2026-12-13 12:35"
   },
   {
+    "keyword": "금천구미용실",
+    "place_name": "리안헤어 시흥사거리점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:36"
+  },
+  {
     "keyword": "시흥동미용실",
     "place_name": "리안헤어 시흥사거리점",
     "rank": 5,
@@ -393040,6 +396670,16 @@
     "datetime": "2026-12-13 12:35"
   },
   {
+    "keyword": "시흥동미용실",
+    "place_name": "리안헤어 시흥사거리점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:36"
+  },
+  {
     "keyword": "동탄미용실",
     "place_name": "리안헤어 제2동탄시범점",
     "rank": 88,
@@ -394200,6 +397840,16 @@
     "datetime": "2026-12-13 13:11"
   },
   {
+    "keyword": "동탄미용실",
+    "place_name": "리안헤어 제2동탄시범점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:29"
+  },
+  {
     "keyword": "2동탄미용실",
     "place_name": "리안헤어 제2동탄시범점",
     "rank": 51,
@@ -395358,6 +399008,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 13:12"
+  },
+  {
+    "keyword": "2동탄미용실",
+    "place_name": "리안헤어 제2동탄시범점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:29"
   },
   {
     "keyword": "안양미용실",
@@ -396560,6 +400220,16 @@
     "datetime": "2026-12-13 12:44"
   },
   {
+    "keyword": "안양미용실",
+    "place_name": "리안헤어 관양동편마을점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:48"
+  },
+  {
     "keyword": "동편마을미용실",
     "place_name": "리안헤어 관양동편마을점",
     "rank": 2,
@@ -397760,6 +401430,16 @@
     "datetime": "2026-12-13 12:44"
   },
   {
+    "keyword": "동편마을미용실",
+    "place_name": "리안헤어 관양동편마을점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:48"
+  },
+  {
     "keyword": "오산미용실",
     "place_name": "리안헤어 오산시청점",
     "rank": 3,
@@ -398820,6 +402500,16 @@
     "datetime": "2026-12-13 15:22"
   },
   {
+    "keyword": "오산미용실",
+    "place_name": "리안헤어 오산시청점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:45"
+  },
+  {
     "keyword": "오산원동미용실",
     "place_name": "리안헤어 오산시청점",
     "rank": 1,
@@ -399798,6 +403488,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:23"
+  },
+  {
+    "keyword": "오산원동미용실",
+    "place_name": "리안헤어 오산시청점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:45"
   },
   {
     "keyword": "오산시청미용실",
@@ -400858,6 +404558,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:23"
+  },
+  {
+    "keyword": "오산시청미용실",
+    "place_name": "리안헤어 오산시청점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:46"
   },
   {
     "keyword": "강서구미용실",
@@ -402040,6 +405750,16 @@
     "datetime": "2026-12-13 12:55"
   },
   {
+    "keyword": "강서구미용실",
+    "place_name": "리안헤어 발산점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:00"
+  },
+  {
     "keyword": "발산역미용실",
     "place_name": "리안헤어 발산점",
     "rank": 28,
@@ -403220,6 +406940,16 @@
     "datetime": "2026-12-13 12:55"
   },
   {
+    "keyword": "발산역미용실",
+    "place_name": "리안헤어 발산점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 14:00"
+  },
+  {
     "keyword": "서대문구미용실",
     "place_name": "리안헤어 명지대점",
     "rank": 27,
@@ -404278,6 +408008,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:24"
+  },
+  {
+    "keyword": "서대문구미용실",
+    "place_name": "리안헤어 명지대점",
+    "rank": 24,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:47"
   },
   {
     "keyword": "남가좌동미용실",
@@ -405340,6 +409080,16 @@
     "datetime": "2026-12-13 15:24"
   },
   {
+    "keyword": "남가좌동미용실",
+    "place_name": "리안헤어 명지대점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:47"
+  },
+  {
     "keyword": "명지대미용실",
     "place_name": "리안헤어 명지대점",
     "rank": 7,
@@ -406398,6 +410148,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:24"
+  },
+  {
+    "keyword": "명지대미용실",
+    "place_name": "리안헤어 명지대점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:47"
   },
   {
     "keyword": "강동구미용실",
@@ -407460,6 +411220,16 @@
     "datetime": "2026-12-13 15:26"
   },
   {
+    "keyword": "강동구미용실",
+    "place_name": "리안헤어 명일역점",
+    "rank": 168,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:48"
+  },
+  {
     "keyword": "명일동미용실",
     "place_name": "리안헤어 명일역점",
     "rank": 12,
@@ -408518,6 +412288,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:26"
+  },
+  {
+    "keyword": "명일동미용실",
+    "place_name": "리안헤어 명일역점",
+    "rank": 25,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:49"
   },
   {
     "keyword": "명일역미용실",
@@ -409580,6 +413360,16 @@
     "datetime": "2026-12-13 15:26"
   },
   {
+    "keyword": "명일역미용실",
+    "place_name": "리안헤어 명일역점",
+    "rank": 13,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:49"
+  },
+  {
     "keyword": "광주미용실",
     "place_name": "리안헤어 봉선점",
     "rank": null,
@@ -410638,6 +414428,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:27"
+  },
+  {
+    "keyword": "광주미용실",
+    "place_name": "리안헤어 봉선점",
+    "rank": 70,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:50"
   },
   {
     "keyword": "광주남구미용실",
@@ -411700,6 +415500,16 @@
     "datetime": "2026-12-13 15:27"
   },
   {
+    "keyword": "광주남구미용실",
+    "place_name": "리안헤어 봉선점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:50"
+  },
+  {
     "keyword": "봉선동미용실",
     "place_name": "리안헤어 봉선점",
     "rank": 10,
@@ -412758,6 +416568,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:27"
+  },
+  {
+    "keyword": "봉선동미용실",
+    "place_name": "리안헤어 봉선점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:50"
   },
   {
     "keyword": "광주남구미용실",
@@ -413970,6 +417790,16 @@
     "datetime": "2026-12-13 12:28"
   },
   {
+    "keyword": "광주남구미용실",
+    "place_name": "리안헤어 광주진월점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:27"
+  },
+  {
     "keyword": "진월동미용실",
     "place_name": "리안헤어 광주진월점",
     "rank": 12,
@@ -415180,6 +419010,16 @@
     "datetime": "2026-12-13 12:28"
   },
   {
+    "keyword": "진월동미용실",
+    "place_name": "리안헤어 광주진월점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:27"
+  },
+  {
     "keyword": "구로미용실",
     "place_name": "보그헤어 신도림역점",
     "rank": 9,
@@ -416150,6 +419990,16 @@
     "datetime": "2026-12-13 15:28"
   },
   {
+    "keyword": "구로미용실",
+    "place_name": "보그헤어 신도림역점",
+    "rank": 14,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:51"
+  },
+  {
     "keyword": "신도림미용실",
     "place_name": "보그헤어 신도림역점",
     "rank": 5,
@@ -417120,6 +420970,16 @@
     "datetime": "2026-12-13 15:28"
   },
   {
+    "keyword": "신도림미용실",
+    "place_name": "보그헤어 신도림역점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:51"
+  },
+  {
     "keyword": "신도림역미용실",
     "place_name": "보그헤어 신도림역점",
     "rank": 5,
@@ -418088,6 +421948,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:28"
+  },
+  {
+    "keyword": "신도림역미용실",
+    "place_name": "보그헤어 신도림역점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:51"
   },
   {
     "keyword": "수원미용실",
@@ -419150,6 +423020,16 @@
     "datetime": "2026-12-13 15:31"
   },
   {
+    "keyword": "수원미용실",
+    "place_name": "리안헤어 수원곡반정점",
+    "rank": 298,
+    "rank_with_ads": null,
+    "page": 5,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:54"
+  },
+  {
     "keyword": "권선구미용실",
     "place_name": "리안헤어 수원곡반정점",
     "rank": 43,
@@ -420210,6 +424090,16 @@
     "datetime": "2026-12-13 15:31"
   },
   {
+    "keyword": "권선구미용실",
+    "place_name": "리안헤어 수원곡반정점",
+    "rank": 53,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:54"
+  },
+  {
     "keyword": "곡반정동미용실",
     "place_name": "리안헤어 수원곡반정점",
     "rank": 2,
@@ -421268,6 +425158,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:31"
+  },
+  {
+    "keyword": "곡반정동미용실",
+    "place_name": "리안헤어 수원곡반정점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:54"
   },
   {
     "keyword": "장안구미용실",
@@ -422380,6 +426280,16 @@
     "datetime": "2026-12-13 12:39"
   },
   {
+    "keyword": "장안구미용실",
+    "place_name": "에이치스타일 정자점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:41"
+  },
+  {
     "keyword": "수원정자동미용실",
     "place_name": "에이치스타일 정자점",
     "rank": 19,
@@ -423490,6 +427400,16 @@
     "datetime": "2026-12-13 12:39"
   },
   {
+    "keyword": "수원정자동미용실",
+    "place_name": "에이치스타일 정자점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:41"
+  },
+  {
     "keyword": "안양미용실",
     "place_name": "리안헤어 안양호계점",
     "rank": 88,
@@ -424548,6 +428468,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:33"
+  },
+  {
+    "keyword": "안양미용실",
+    "place_name": "리안헤어 안양호계점",
+    "rank": 163,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:56"
   },
   {
     "keyword": "동안구미용실",
@@ -425610,6 +429540,16 @@
     "datetime": "2026-12-13 15:34"
   },
   {
+    "keyword": "동안구미용실",
+    "place_name": "리안헤어 안양호계점",
+    "rank": 130,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:56"
+  },
+  {
     "keyword": "호계동미용실",
     "place_name": "리안헤어 안양호계점",
     "rank": 44,
@@ -426668,6 +430608,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:34"
+  },
+  {
+    "keyword": "호계동미용실",
+    "place_name": "리안헤어 안양호계점",
+    "rank": 66,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:57"
   },
   {
     "keyword": "낙성대미용실",
@@ -427850,6 +431800,16 @@
     "datetime": "2026-12-13 12:47"
   },
   {
+    "keyword": "낙성대미용실",
+    "place_name": "리안헤어 낙성대점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:52"
+  },
+  {
     "keyword": "낙성대역미용실",
     "place_name": "리안헤어 낙성대점",
     "rank": 32,
@@ -429028,6 +432988,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 12:47"
+  },
+  {
+    "keyword": "낙성대역미용실",
+    "place_name": "리안헤어 낙성대점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:52"
   },
   {
     "keyword": "수서동미용실",
@@ -430230,6 +434200,16 @@
     "datetime": "2026-12-13 12:32"
   },
   {
+    "keyword": "수서동미용실",
+    "place_name": "리안헤어 수서역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:32"
+  },
+  {
     "keyword": "수서역미용실",
     "place_name": "리안헤어 수서역점",
     "rank": 2,
@@ -431430,6 +435410,16 @@
     "datetime": "2026-12-13 12:32"
   },
   {
+    "keyword": "수서역미용실",
+    "place_name": "리안헤어 수서역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:32"
+  },
+  {
     "keyword": "강동구미용실",
     "place_name": "리안헤어 상일동역점",
     "rank": 143,
@@ -432488,6 +436478,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:35"
+  },
+  {
+    "keyword": "강동구미용실",
+    "place_name": "리안헤어 상일동역점",
+    "rank": 64,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:58"
   },
   {
     "keyword": "상일동미용실",
@@ -433550,6 +437550,16 @@
     "datetime": "2026-12-13 15:35"
   },
   {
+    "keyword": "상일동미용실",
+    "place_name": "리안헤어 상일동역점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:58"
+  },
+  {
     "keyword": "상일동역미용실",
     "place_name": "리안헤어 상일동역점",
     "rank": 12,
@@ -434608,6 +438618,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:35"
+  },
+  {
+    "keyword": "상일동역미용실",
+    "place_name": "리안헤어 상일동역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:58"
   },
   {
     "keyword": "강동구미용실",
@@ -435670,6 +439690,16 @@
     "datetime": "2026-12-13 15:37"
   },
   {
+    "keyword": "강동구미용실",
+    "place_name": "리안헤어 고덕역점",
+    "rank": 97,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 16:59"
+  },
+  {
     "keyword": "고덕동미용실",
     "place_name": "리안헤어 고덕역점",
     "rank": 94,
@@ -436698,6 +440728,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:37"
+  },
+  {
+    "keyword": "고덕동미용실",
+    "place_name": "리안헤어 고덕역점",
+    "rank": 97,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:00"
   },
   {
     "keyword": "고덕역미용실",
@@ -437760,6 +441800,16 @@
     "datetime": "2026-12-13 15:37"
   },
   {
+    "keyword": "고덕역미용실",
+    "place_name": "리안헤어 고덕역점",
+    "rank": 6,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:00"
+  },
+  {
     "keyword": "화성미용실",
     "place_name": "리안헤어 화성남양점",
     "rank": 94,
@@ -438818,6 +442868,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:39"
+  },
+  {
+    "keyword": "화성미용실",
+    "place_name": "리안헤어 화성남양점",
+    "rank": 183,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:01"
   },
   {
     "keyword": "화성남양미용실",
@@ -439880,6 +443940,16 @@
     "datetime": "2026-12-13 15:39"
   },
   {
+    "keyword": "화성남양미용실",
+    "place_name": "리안헤어 화성남양점",
+    "rank": 5,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:02"
+  },
+  {
     "keyword": "남양읍미용실",
     "place_name": "리안헤어 화성남양점",
     "rank": 3,
@@ -440858,6 +444928,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:39"
+  },
+  {
+    "keyword": "남양읍미용실",
+    "place_name": "리안헤어 화성남양점",
+    "rank": 8,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:02"
   },
   {
     "keyword": "영통미용실",
@@ -441920,6 +446000,16 @@
     "datetime": "2026-12-13 15:40"
   },
   {
+    "keyword": "영통미용실",
+    "place_name": "리안헤어 영통구청점",
+    "rank": 134,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:03"
+  },
+  {
     "keyword": "매탄동미용실",
     "place_name": "리안헤어 영통구청점",
     "rank": 15,
@@ -442980,6 +447070,16 @@
     "datetime": "2026-12-13 15:41"
   },
   {
+    "keyword": "매탄동미용실",
+    "place_name": "리안헤어 영통구청점",
+    "rank": 12,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:03"
+  },
+  {
     "keyword": "영통구청미용실",
     "place_name": "리안헤어 영통구청점",
     "rank": 3,
@@ -444038,6 +448138,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:41"
+  },
+  {
+    "keyword": "영통구청미용실",
+    "place_name": "리안헤어 영통구청점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:03"
   },
   {
     "keyword": "세류동미용실",
@@ -445240,6 +449350,16 @@
     "datetime": "2026-12-13 12:29"
   },
   {
+    "keyword": "세류동미용실",
+    "place_name": "리안헤어 매교역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:29"
+  },
+  {
     "keyword": "매교역미용실",
     "place_name": "리안헤어 매교역점",
     "rank": 62,
@@ -446440,6 +450560,16 @@
     "datetime": "2026-12-13 12:30"
   },
   {
+    "keyword": "매교역미용실",
+    "place_name": "리안헤어 매교역점",
+    "rank": null,
+    "rank_with_ads": null,
+    "page": null,
+    "note": "오류: Message: unknown error: net::ERR_INTERNET_DISCONNECTED\n  (Session info: chrome=158.0.8127.109)\nStacktrace:\nSymbols not a",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 13:29"
+  },
+  {
     "keyword": "수원미용실",
     "place_name": "리안헤어 세류점",
     "rank": 143,
@@ -447498,6 +451628,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:42"
+  },
+  {
+    "keyword": "수원미용실",
+    "place_name": "리안헤어 세류점",
+    "rank": 155,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:05"
   },
   {
     "keyword": "권선구미용실",
@@ -448560,6 +452700,16 @@
     "datetime": "2026-12-13 15:42"
   },
   {
+    "keyword": "권선구미용실",
+    "place_name": "리안헤어 세류점",
+    "rank": 20,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:05"
+  },
+  {
     "keyword": "세류동미용실",
     "place_name": "리안헤어 세류점",
     "rank": 5,
@@ -449620,6 +453770,16 @@
     "datetime": "2026-12-13 15:43"
   },
   {
+    "keyword": "세류동미용실",
+    "place_name": "리안헤어 세류점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:05"
+  },
+  {
     "keyword": "영통미용실",
     "place_name": "리안헤어 망포역점",
     "rank": 27,
@@ -450668,6 +454828,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:44"
+  },
+  {
+    "keyword": "영통미용실",
+    "place_name": "리안헤어 망포역점",
+    "rank": 107,
+    "rank_with_ads": null,
+    "page": 2,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:07"
   },
   {
     "keyword": "망포동미용실",
@@ -451720,6 +455890,16 @@
     "datetime": "2026-12-13 15:44"
   },
   {
+    "keyword": "망포동미용실",
+    "place_name": "리안헤어 망포역점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:07"
+  },
+  {
     "keyword": "망포역미용실",
     "place_name": "리안헤어 망포역점",
     "rank": 9,
@@ -452768,6 +456948,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:44"
+  },
+  {
+    "keyword": "망포역미용실",
+    "place_name": "리안헤어 망포역점",
+    "rank": 30,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:07"
   },
   {
     "keyword": "아산미용실",
@@ -453820,6 +458010,16 @@
     "datetime": "2026-12-13 15:45"
   },
   {
+    "keyword": "아산미용실",
+    "place_name": "리안헤어 아산탕정역점",
+    "rank": 38,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:08"
+  },
+  {
     "keyword": "탕정미용실",
     "place_name": "리안헤어 아산탕정역점",
     "rank": 12,
@@ -454870,6 +459070,16 @@
     "datetime": "2026-12-13 15:45"
   },
   {
+    "keyword": "탕정미용실",
+    "place_name": "리안헤어 아산탕정역점",
+    "rank": 13,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:08"
+  },
+  {
     "keyword": "탕정역미용실",
     "place_name": "리안헤어 아산탕정역점",
     "rank": 8,
@@ -455918,6 +460128,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:46"
+  },
+  {
+    "keyword": "탕정역미용실",
+    "place_name": "리안헤어 아산탕정역점",
+    "rank": 9,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:08"
   },
   {
     "keyword": "천안아산미용실",
@@ -456980,6 +461200,16 @@
     "datetime": "2026-12-13 15:46"
   },
   {
+    "keyword": "천안아산미용실",
+    "place_name": "리안헤어 이마트트레이더스 천안아산점",
+    "rank": 1,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:09"
+  },
+  {
     "keyword": "아산미용실",
     "place_name": "리안헤어 이마트트레이더스 천안아산점",
     "rank": null,
@@ -458038,6 +462268,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:47"
+  },
+  {
+    "keyword": "아산미용실",
+    "place_name": "리안헤어 이마트트레이더스 천안아산점",
+    "rank": 15,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:09"
   },
   {
     "keyword": "배방미용실",
@@ -459100,6 +463340,16 @@
     "datetime": "2026-12-13 15:47"
   },
   {
+    "keyword": "배방미용실",
+    "place_name": "리안헤어 이마트트레이더스 천안아산점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:09"
+  },
+  {
     "keyword": "천안미용실",
     "place_name": "리안헤어 신불당점",
     "rank": 66,
@@ -460148,6 +464398,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:48"
+  },
+  {
+    "keyword": "천안미용실",
+    "place_name": "리안헤어 신불당점",
+    "rank": 72,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:11"
   },
   {
     "keyword": "불당동미용실",
@@ -461200,6 +465460,16 @@
     "datetime": "2026-12-13 15:48"
   },
   {
+    "keyword": "불당동미용실",
+    "place_name": "리안헤어 신불당점",
+    "rank": 34,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:11"
+  },
+  {
     "keyword": "신불당미용실",
     "place_name": "리안헤어 신불당점",
     "rank": 19,
@@ -462158,6 +466428,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:48"
+  },
+  {
+    "keyword": "신불당미용실",
+    "place_name": "리안헤어 신불당점",
+    "rank": 30,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:11"
   },
   {
     "keyword": "익산미용실",
@@ -463218,6 +467498,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:49"
+  },
+  {
+    "keyword": "익산미용실",
+    "place_name": "리안헤어 익산모현점",
+    "rank": 21,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:12"
   },
   {
     "keyword": "익산모현동미용실",
@@ -464300,6 +468590,16 @@
     "datetime": "2026-12-13 15:49"
   },
   {
+    "keyword": "익산모현동미용실",
+    "place_name": "리안헤어 익산모현점",
+    "rank": 8,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:12"
+  },
+  {
     "keyword": "모현동미용실",
     "place_name": "리안헤어 익산모현점",
     "rank": 8,
@@ -465298,6 +469598,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:49"
+  },
+  {
+    "keyword": "모현동미용실",
+    "place_name": "리안헤어 익산모현점",
+    "rank": 15,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:12"
   },
   {
     "keyword": "송파구미용실",
@@ -466350,6 +470660,16 @@
     "datetime": "2026-12-13 15:51"
   },
   {
+    "keyword": "송파구미용실",
+    "place_name": "리안헤어 가락시장역점",
+    "rank": 155,
+    "rank_with_ads": null,
+    "page": 3,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:14"
+  },
+  {
     "keyword": "가락동미용실",
     "place_name": "리안헤어 가락시장역점",
     "rank": 14,
@@ -467398,6 +471718,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:51"
+  },
+  {
+    "keyword": "가락동미용실",
+    "place_name": "리안헤어 가락시장역점",
+    "rank": 19,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:14"
   },
   {
     "keyword": "가락시장역미용실",
@@ -468450,6 +472780,16 @@
     "datetime": "2026-12-13 15:51"
   },
   {
+    "keyword": "가락시장역미용실",
+    "place_name": "리안헤어 가락시장역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:14"
+  },
+  {
     "keyword": "은평구미용실",
     "place_name": "보그헤어 응암역점",
     "rank": 7,
@@ -469410,6 +473750,16 @@
     "datetime": "2026-12-13 15:52"
   },
   {
+    "keyword": "은평구미용실",
+    "place_name": "보그헤어 응암역점",
+    "rank": 31,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:15"
+  },
+  {
     "keyword": "응암동미용실",
     "place_name": "보그헤어 응암역점",
     "rank": 1,
@@ -470370,6 +474720,16 @@
     "datetime": "2026-12-13 15:52"
   },
   {
+    "keyword": "응암동미용실",
+    "place_name": "보그헤어 응암역점",
+    "rank": 3,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:15"
+  },
+  {
     "keyword": "응암역미용실",
     "place_name": "보그헤어 응암역점",
     "rank": 1,
@@ -471328,6 +475688,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 15:52"
+  },
+  {
+    "keyword": "응암역미용실",
+    "place_name": "보그헤어 응암역점",
+    "rank": 4,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 17:15"
   },
   {
     "keyword": "은평구미용실",
@@ -472438,6 +476808,16 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:00"
+  },
+  {
+    "keyword": "은평구미용실",
+    "place_name": "보그헤어 응암역2호점",
+    "rank": 28,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:23"
   },
   {
     "keyword": "신사동미용실",
@@ -473568,5 +477948,15 @@
     "note": "",
     "date": "2026-12-13",
     "datetime": "2026-12-13 14:00"
+  },
+  {
+    "keyword": "신사동미용실",
+    "place_name": "보그헤어 응암역2호점",
+    "rank": 2,
+    "rank_with_ads": null,
+    "page": 1,
+    "note": "",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14 15:23"
   }
 ]
